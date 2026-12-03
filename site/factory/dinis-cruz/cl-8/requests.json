@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-03T14:45Z",
+  "updated": "2026-12-03T14:48Z",
   "chain": [
     "brief",
     "decision",
@@ -21,12 +21,12 @@
       "file": "site/factory/dinis-cruz/cl-8/requests/2026-12-03__jml/site.json",
       "chain": {
         "brief": "done: cl-8.maestro's start prompt",
-        "decision": "waiting: Dinis's yes in this session (README: a request is committed only with Dinis's yes for that site)",
+        "decision": "relayed yes, not yet in this session: Dinis in cl-8.maestro's session ~14:46 UTC 3 Dec, voice-typed, as relayed: \"Yes, if we don't have a WSL repository, let's create one.\" (WSL read as JML by cl-8.maestro). Asked Dinis in this session.",
         "commit": "waiting: cl-8.factory has no IaC policy entry and no push",
         "merge": "waiting",
         "created": "waiting"
       },
-      "open_question": "Name: the brief says Site__Agent__JML (shared role site, the pattern of Site__Agent__Historian). The per-account home pattern (requests/README.md, 25 Nov) would be Site__Agent__JML__Claude__8. Prepared as asked; Dinis to confirm."
+      "open_question": "Name: relay points to Site__Agent__JML; per-account pattern would be Site__Agent__JML__Claude__8. Prepared as Site__Agent__JML."
     }
   ]
 }
