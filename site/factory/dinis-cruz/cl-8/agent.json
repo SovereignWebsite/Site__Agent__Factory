@@ -47,5 +47,7 @@
     "role.md",
     "restart.md",
     "jml.txt"
-  ]
+  ],
+  "reports_to_home": "https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8",
+  "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time."
 }
