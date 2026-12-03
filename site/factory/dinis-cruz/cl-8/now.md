@@ -9,8 +9,11 @@ Updated 2026-12-03T14:45Z.
   > Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].
 - So every commit here is signed but local only; nothing is pushed. Both repositories were read by public clone.
 
+## JML checklist
+- jml.json and jml.txt here: 19 checks, 12 done, 4 partial, 3 n/a; verify.mjs --repo: 0 failed.
+
 ## Open
-- F-CL8-1, Site__Agent__JML for cl-8.jml@dinis: prepared in requests/2026-12-03__jml/site.json. Waits on Dinis's yes in this session, and on a factory with requests/** rights to commit it (IaC policy/abp.json has no entry for cl-8.factory).
+- F-CL8-1, Site__Agent__JML for cl-8.jml@dinis: prepared in requests/2026-12-03__jml/site.json. Checked locally with IaC build/requests.mjs: validate returns no errors, repoName Site__Agent__JML, host jml.agents.sovereignweb.site. Waits on Dinis's yes in this session, and on a factory with requests/** rights to commit it (IaC policy/abp.json has no entry for cl-8.factory).
 - Name question: Site__Agent__JML (as asked; shared role site) or Site__Agent__JML__Claude__8 (the per-account home pattern).
 
 ## What was slow or unclear (for streamlining)
