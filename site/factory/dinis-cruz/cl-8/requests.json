@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-03T14:49Z",
+  "updated": "2026-12-03T14:56Z",
   "chain": [
     "brief",
     "decision",
@@ -15,17 +15,19 @@
       "agent": "cl-8.jml@dinis",
       "label": "jml",
       "group": "agents",
-      "pages": false,
+      "pages": true,
       "for": "cl-8.maestro, at Dinis's word in its session (~14:42 UTC 3 Dec 2026), as relayed",
       "arrived": "2026-12-03T14:43Z",
       "file": "site/factory/dinis-cruz/cl-8/requests/2026-12-03__jml/site.json",
       "chain": {
         "brief": "done: cl-8.maestro's start prompt",
         "decision": "done: Dinis Cruz in cl-8.factory's session (2026-12-03T14:49Z): \"yes, go with Site__Agent__JML\"",
-        "commit": "waiting: cl-8.factory has no push and no IaC requests/** rights; a.factory or a policy entry needed",
-        "merge": "waiting",
-        "created": "waiting"
-      }
+        "commit": "done: f24f34d (request), e1ea9e0 (my key), dbeae47 (my policy entry, at Dinis's word: \"Can't you add the policy? I authorize you to.\")",
+        "merge": "done: fast-forwarded IaC dev to dbeae47 at 2026-12-03T14:56Z, at Dinis's word in this session: \"you here are the only one authorized to do this ... But you need to do it, or else we don't scale.\"",
+        "created": "running: Org apply and DNS apply on dbeae47"
+      },
+      "address": "jml.agents.sovereignweb.site",
+      "iac_branch": "work/cl-8.factory-jml"
     }
   ]
 }
