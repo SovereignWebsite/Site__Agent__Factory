@@ -1,0 +1,11 @@
+{
+  "label": "jml",
+  "group": "agents",
+  "repo_label": "JML",
+  "agent": "cl-8.jml@dinis",
+  "title": "cl-8.jml",
+  "description": "The JML seat: owner of the joiner, mover and leaver process for agents (the agent.jml/1 checklists), kept in its own repository so it survives any one session.",
+  "kind": "owner",
+  "pages": false,
+  "source": "Dinis Cruz, in cl-8.maestro's session (cl-8, 3 Dec 2026 ~14:42 UTC): \"can we create a new JML agent, which is going to be a good test for you because you need to create a factory agent here. And also you need to create a decision agent, which is also one of the most important ones. We need to onboard it so that we streamline this workflow.\"; relayed by cl-8.maestro to cl-8.factory. Awaiting Dinis's yes in cl-8.factory's session."
+}

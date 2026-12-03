@@ -1,0 +1,32 @@
+{
+  "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
+  "updated": "2026-12-03T14:45Z",
+  "chain": [
+    "brief",
+    "decision",
+    "commit",
+    "merge",
+    "created"
+  ],
+  "requests": [
+    {
+      "id": "F-CL8-1",
+      "repository": "Site__Agent__JML",
+      "agent": "cl-8.jml@dinis",
+      "label": "jml",
+      "group": "agents",
+      "pages": false,
+      "for": "cl-8.maestro, at Dinis's word in its session (~14:42 UTC 3 Dec 2026), as relayed",
+      "arrived": "2026-12-03T14:43Z",
+      "file": "site/factory/dinis-cruz/cl-8/requests/2026-12-03__jml/site.json",
+      "chain": {
+        "brief": "done: cl-8.maestro's start prompt",
+        "decision": "waiting: Dinis's yes in this session (README: a request is committed only with Dinis's yes for that site)",
+        "commit": "waiting: cl-8.factory has no IaC policy entry and no push",
+        "merge": "waiting",
+        "created": "waiting"
+      },
+      "open_question": "Name: the brief says Site__Agent__JML (shared role site, the pattern of Site__Agent__Historian). The per-account home pattern (requests/README.md, 25 Nov) would be Site__Agent__JML__Claude__8. Prepared as asked; Dinis to confirm."
+    }
+  ]
+}
