@@ -28,15 +28,10 @@
   },
   "wake": "none",
   "state": "blocked",
-  "updated": "2026-12-03T14:45Z",
+  "updated": "2026-12-03T14:49Z",
   "waiting_on": [
     {
       "what": "Push access to Site__Agent__Factory and SovereignWebsite__IaC: add_repo refused: Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].",
-      "who": "Dinis",
-      "since": "2026-12-03T14:45Z"
-    },
-    {
-      "what": "Dinis's yes, in this session, for the request Site__Agent__JML (cl-8.jml@dinis)",
       "who": "Dinis",
       "since": "2026-12-03T14:45Z"
     },
