@@ -19,26 +19,21 @@
     "in_team_keys_json": false
   },
   "policy": {
-    "iac_entry": null,
-    "note": "SovereignWebsite__IaC policy/abp.json has no entry for cl-8.factory@dinis, so I may not commit to IaC requests/** or team/keys.json."
+    "iac_entry": "cl-8.factory@dinis, dbeae47 on IaC dev",
+    "note": "written at Dinis's word in this session; IaC Checks refuses it until the policy-paths rule allows it"
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: read (public clone); push refused",
     "project": "SovereignWebsite/SovereignWebsite__IaC: read (public clone); push refused"
   },
   "wake": "none",
-  "state": "blocked",
-  "updated": "2026-12-03T14:49Z",
+  "state": "working",
+  "updated": "2026-12-03T14:59Z",
   "waiting_on": [
     {
-      "what": "Push access to Site__Agent__Factory and SovereignWebsite__IaC: add_repo refused: Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].",
+      "what": "Push access to Site__Agent__Factory (add_repo refused: [Unauthorized Access])",
       "who": "Dinis",
-      "since": "2026-12-03T14:45Z"
-    },
-    {
-      "what": "An IaC policy entry and a team/keys.json entry for cl-8.factory@dinis, or a factory with requests/** rights (a.factory) to commit the request",
-      "who": "Dinis",
-      "since": "2026-12-03T14:45Z"
+      "since": "2026-12-03T14:44Z"
     }
   ],
   "read_next": [

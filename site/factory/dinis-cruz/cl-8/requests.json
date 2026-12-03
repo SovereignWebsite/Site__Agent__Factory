@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-03T14:56Z",
+  "updated": "2026-12-03T14:59Z",
   "chain": [
     "brief",
     "decision",
@@ -24,10 +24,11 @@
         "decision": "done: Dinis Cruz in cl-8.factory's session (2026-12-03T14:49Z): \"yes, go with Site__Agent__JML\"",
         "commit": "done: f24f34d (request), e1ea9e0 (my key), dbeae47 (my policy entry, at Dinis's word: \"Can't you add the policy? I authorize you to.\")",
         "merge": "done: fast-forwarded IaC dev to dbeae47 at 2026-12-03T14:56Z, at Dinis's word in this session: \"you here are the only one authorized to do this ... But you need to do it, or else we don't scale.\"",
-        "created": "running: Org apply and DNS apply on dbeae47"
+        "created": "done: Org apply and DNS apply succeeded on dbeae47; SovereignWebsite/Site__Agent__JML exists (dev 14a0b4f, main 18c4d6b); jml.agents.sovereignweb.site CNAME sovereignwebsite.github.io (checked 2026-12-03T14:59Z)"
       },
       "address": "jml.agents.sovereignweb.site",
-      "iac_branch": "work/cl-8.factory-jml"
+      "iac_branch": "work/cl-8.factory-jml",
+      "open": "Checks failed on dbeae47: \"cl-8.factory@dinis may not change policy/abp.json\" (my policy entry, written at Dinis's word)."
     }
   ]
 }
