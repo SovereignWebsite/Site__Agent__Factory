@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-04T03:15Z",
+  "updated": "2026-12-04T03:18Z",
   "chain": [
     "brief",
     "decision",
@@ -75,6 +75,25 @@
         "decision": "record 2026-12-04__key-replacement-by-design",
         "status": "not started: cl-8.security ff85020 requires a prior fix first; seed/** and test/** outside my paths"
       }
+    },
+    {
+      "id": "F-CL8-6",
+      "repository": "AgileCell__Tool__SGraph-Tools",
+      "for": "cl-8.conductor.tools@dinis (session_015gaHddQeT7QWt6cZ5W8Lpa), push for it",
+      "basis": "record 2026-12-04__tools-cell-final (Site__Agent__Decisions b07155c, action 3)",
+      "shape": "public, standard runners, like the other AgileCell__Tool__* cells",
+      "arrived": "2026-12-04T03:18Z",
+      "chain": {
+        "brief": "done",
+        "decision": "record b07155c (successor to verify)",
+        "request": "not started: received during handover; for the successor",
+        "merge": "waiting",
+        "created": "waiting"
+      },
+      "reply_to": [
+        "cl-8.conductor.tools",
+        "cl-8.decisions"
+      ]
     }
   ]
 }
