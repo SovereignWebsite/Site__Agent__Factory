@@ -28,8 +28,8 @@
     "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo 2026-12-04T13:24Z, at Dinis's word in this session: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\")"
   },
   "wake": "none",
-  "state": "working",
-  "updated": "2026-12-04T13:26Z",
+  "state": "handover",
+  "updated": "2026-12-04T13:47Z",
   "waiting_on": [
     {
       "what": "Answer on making SovereignWeb-Site/Site__Factory public (Dinis's ask)",
@@ -67,5 +67,10 @@
     "agent": "cl-8.account.conductor@dinis (gen 5)",
     "session": "https://claude.ai/code/session_015gaHdc2LVRxQFYUF97v8ap",
     "since": "2026-12-04T13:04Z"
+  },
+  "handover": {
+    "reason": "context about 240k, at the 250k rule",
+    "at": "2026-12-04T13:47Z",
+    "restart": "restart.md"
   }
 }
