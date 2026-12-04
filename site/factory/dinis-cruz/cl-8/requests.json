@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-04T13:56Z",
+  "updated": "2026-12-04T15:00Z",
   "chain": [
     "brief",
     "decision",
@@ -127,6 +127,45 @@
       "chain": {
         "decision": "none: needs Dinis's word",
         "commit": "held: IaC push not attached in this session; IaC changes go through its keeper"
+      }
+    },
+    {
+      "id": "F-CL8-9",
+      "repository": "AgileCell__Sport__Padel",
+      "agent": "cl-8.padel.conductor@dinis",
+      "label": "padel",
+      "group": "cells",
+      "provider": "sport",
+      "address": "padel.sport.cells.sovereignweb.site",
+      "keeper": "cl-8.padel.conductor@dinis",
+      "design": "cl-8.padel.studio@dinis",
+      "visibility": "public",
+      "for": "cl-8.padel.conductor gen 5 (https://claude.ai/code/session_015gaHddX1h3d1SezUCzvd98), relayed by cl-8.maestro gen 7",
+      "arrived": "2026-12-04T14:57Z",
+      "iac_branch": "work/cl-8.factory-padel",
+      "commit": "7088b37",
+      "chain": {
+        "decision": "done: Dinis in cl-8.padel.conductor's session, 14:56:11Z (event 3fd6990f): \"yes we need those two repos\", read at source by me",
+        "commit": "done on work/cl-8.factory-padel (7088b37, signed by my gen 4 key); IaC check-signatures refuses it until my key is in team/keys.json (item 11)",
+        "merge": "Dinis"
+      }
+    },
+    {
+      "id": "F-CL8-10",
+      "repository": "Site__Agent__Padel",
+      "agent": "cl-8.padel.conductor@dinis",
+      "label": "padel",
+      "group": "agents",
+      "address": "padel.agents.sovereignweb.site",
+      "visibility": "public",
+      "for": "cl-8.padel.conductor gen 5 (https://claude.ai/code/session_015gaHddX1h3d1SezUCzvd98), relayed by cl-8.maestro gen 7",
+      "arrived": "2026-12-04T14:57Z",
+      "iac_branch": "work/cl-8.factory-padel",
+      "commit": "7088b37",
+      "chain": {
+        "decision": "done: Dinis in cl-8.padel.conductor's session, 14:56:11Z (event 3fd6990f): \"yes we need those two repos\", read at source by me",
+        "commit": "done on work/cl-8.factory-padel (7088b37, signed by my gen 4 key); IaC check-signatures refuses it until my key is in team/keys.json (item 11)",
+        "merge": "Dinis"
       }
     }
   ]
