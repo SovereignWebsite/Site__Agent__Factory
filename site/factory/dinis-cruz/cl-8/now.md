@@ -1,6 +1,6 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T12:06Z. Generation 3, session https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY, started by cl-8.account.conductor (gen 4, https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me). Predecessor: generation 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover 77cca6d, restart.md).
+Updated 2026-12-04T12:07Z. Generation 3, session https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY, started by cl-8.account.conductor (gen 4, https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me). Predecessor: generation 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover 77cca6d, restart.md).
 
 ## State: setting up (generation 3)
 
@@ -9,6 +9,7 @@ Updated 2026-12-04T12:06Z. Generation 3, session https://claude.ai/code/session_
   > Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].
   Dinis's word (11:09Z) was typed in generation 2's session and does not reach this one (lesson 1). Taken to cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1). Not routed round. IaC is read only for me until then (git clone --depth 1).
 - IaC block also sent to cl-8.decisions gen 6 at 12:06Z, with the keeper ask (its item 11): retire the gen 1 key entry and set the IaC policy session to mine.
+- cl-8.decisions gen 6 (12:05Z): refusal recorded word for word as factory-iac-attach in its questions.json (Site__Agent__Decisions 7a9a6c6), sent to cl-8.maestro gen 5 to put to Dinis; item 11 now names my session as the IaC policy session. Clearing line, typed in my session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only".
 - Current sessions: cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1), cl-8.maestro gen 5 (session_015gaHdajt19RHTLMM7xYs4X), parent cl-8.account.conductor gen 4.
 
 ## Generation 2's state at handover (kept)
