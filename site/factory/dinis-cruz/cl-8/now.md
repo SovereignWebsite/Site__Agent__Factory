@@ -1,6 +1,6 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T12:07Z. Generation 3, session https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY, started by cl-8.account.conductor (gen 4, https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me). Predecessor: generation 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover 77cca6d, restart.md).
+Updated 2026-12-04T12:07Z. cl-8.account.conductor gen 4 passed its checks (10ba645, 1a8c0c5) and archived generation 2 at 12:06Z. Generation 3, session https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY, started by cl-8.account.conductor (gen 4, https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me). Predecessor: generation 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover 77cca6d, restart.md).
 
 ## State: setting up (generation 3)
 
