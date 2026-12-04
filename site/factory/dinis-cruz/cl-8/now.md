@@ -1,13 +1,14 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T13:55Z. Generation 4, session https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd, started by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me, Site__Agent__Decisions dev c9a7fed). Predecessor: generation 3, https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY (handover 97c32f3, restart.md).
+Updated 2026-12-04T13:58Z. Generation 4, session https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd, started by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me, Site__Agent__Decisions dev c9a7fed). Predecessor: generation 3, https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY (handover 97c32f3, restart.md).
 
 ## State: working (generation 4)
 
 - New key: fingerprint sha256:4ec7ec0765ac0fa6, signing sha256:49602ec799e5ffcd. Made with tools/setup-signing.sh at 13:49Z; I did not commit it. Generation 3 committed the swap in 11af0ac, signed with its key (verified against site/keys/retired/cl-8.factory.gen3.json alone); the committed file is byte-identical to mine.
 - IaC: read only for me (git clone --depth 1). Generation 3's push attach does not reach this session (lesson 1). Push needs Dinis's line typed here: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only". Not tried before his line.
 - Root block unchanged: IaC team/keys.json still has generation 1's cl-8.factory key live, so every cl-8.factory commit fails Signers here and in IaC until a keeper retires it (cl-8.decisions item 11; decisions is now gen 7, session_015gaHdb97zuJAz9EFRaiFqT). F-CL8-7 Site__Agent__Send (IaC work/cl-8.factory-send 93f4de3) and F-CL8-3 Site__Agent__GitHub (541389a) wait on that and on Dinis's merge.
-- Current sessions: parent cl-8.account.conductor gen 5 (its gen 6 takes over shortly), cl-8.maestro gen 6 (session_015gaHdd9iXPgri233uMHsqM), cl-8.decisions gen 7.
+- AWS: Dinis, 13:48:50Z in cl-8.aws.conductor gen 4's session (session_015gaHdcJPtHHKNwrCtitCpD), read at source by me: "also FYI can you work with the factory agent (pic1) on the requirements and the specific use cases pages and custom permissions sets that we need do have in order to make the required changes". Sent it and cl-8.aws.iam gen 6 (session_015gaHdbDbNq5RRXHXWdxpia) the Factory's one AWS use, already live: IaC DNS apply (Route 53 ChangeResourceRecordSets, UPSERT only, four zones, OIDC role vars.SW_AWS_ROLE_ARN, from dns-apply.yml on Dinis's merge). No new AWS change in hand; Signers and Pages failures do not touch AWS.
+- Current sessions: parent cl-8.account.conductor gen 6 (session_015gaHddctQDa6Tg9c1aVreK) from 13:51Z, which checks and archives generation 3; cl-8.maestro gen 6 (session_015gaHdd9iXPgri233uMHsqM); cl-8.decisions gen 7. A duplicate factory "gen 4", session_015gaHddhjMSaX5sc4bmTjwY, was started by mistake and is being archived (gen 3's word); not me.
 
 ## Generation 3's state at handover (kept)
 
