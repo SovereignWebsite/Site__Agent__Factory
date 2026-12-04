@@ -1,0 +1,41 @@
++==============================================================================+
+| AGENT JML  JOINER  cl-8.factory@dinis (gen 2)                                |
+| account cl-8   at 2026-12-04T04:22:44Z                                       |
+| https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ                      |
+| predecessor https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff          |
++==============================================================================+
+| IDENTITY      [##########] 5/5                                               |
+|   [x] name                   (self) Name as signed and session title         |
+|   [x] session                       Session                                  |
+|   [x] key-published                 Own signing key published                |
+|   [x] signing-verified              My commits verify against my key         |
+|   [x] area                          Area files and index entry               |
++------------------------------------------------------------------------------+
+| MANDATE       [##########] 4/4                                               |
+|   [x] instructs                     Who instructs                            |
+|   [x] mandate                (self) The words that started me                |
+|   [x] reports-to                    Who I report to                          |
+|   [x] role                          Role, does and never                     |
++------------------------------------------------------------------------------+
+| POLICY        [########..] 3/4                                               |
+|   [x] abp                           ABP in force                             |
+|   [~] grant                         My role in the ABP                       |
+|         > IaC entry exists (dbeae47) but names generation 1's session; updat |
+|   [x] claude-md                     CLAUDE.md read                           |
+|   [x] hold                          No HOLD.md                               |
++------------------------------------------------------------------------------+
+| REPOSITORIES  [..........] 0/1                                               |
+|   [~] repos                         Repositories and access                  |
+|         > IaC refusal with cl-8.decisions gen 3 since 2026-12-04T04:22:44Z   |
++------------------------------------------------------------------------------+
+| ACCESS        [########..] 4/5                                               |
+|   [~] connectors             (self) Connectors                               |
+|         > attached, none used, none granted                                  |
+|   [x] secrets                (self) Secrets held                             |
+|   [-] vaults                 (self) Vaults                                   |
+|   [-] schedules              (self) Scheduled wakes                          |
+|   [-] sessions                      May start or archive sessions            |
++------------------------------------------------------------------------------+
+| done 13  partial 3  missing 0  n/a 3   of 19                                 |
+| [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
++==============================================================================+

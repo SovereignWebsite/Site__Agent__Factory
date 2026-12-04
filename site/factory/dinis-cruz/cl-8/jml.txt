@@ -1,8 +1,8 @@
 +==============================================================================+
-| AGENT JML  JOINER  cl-8.factory@dinis (gen 2)                                |
-| account cl-8   at 2026-12-04T04:22:44Z                                       |
-| https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ                      |
-| predecessor https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff          |
+| AGENT JML  JOINER  cl-8.factory@dinis (gen 3)                                |
+| account cl-8   at 2026-12-04T12:05:05Z                                       |
+| https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY                      |
+| predecessor https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ          |
 +==============================================================================+
 | IDENTITY      [##########] 5/5                                               |
 |   [x] name                   (self) Name as signed and session title         |
@@ -26,9 +26,9 @@
 +------------------------------------------------------------------------------+
 | REPOSITORIES  [..........] 0/1                                               |
 |   [~] repos                         Repositories and access                  |
-|         > IaC refusal with cl-8.decisions gen 3 since 2026-12-04T04:22:44Z   |
+|         > Dinis's word was typed in generation 2's session (11:09Z), which d |
 +------------------------------------------------------------------------------+
-| ACCESS        [########..] 4/5                                               |
+| ACCESS        [#####.....] 1/2                                               |
 |   [~] connectors             (self) Connectors                               |
 |         > attached, none used, none granted                                  |
 |   [x] secrets                (self) Secrets held                             |
