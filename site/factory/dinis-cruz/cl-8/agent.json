@@ -23,17 +23,17 @@
     "note": "written at Dinis's word in this session; IaC Checks refuses it until the policy-paths rule allows it"
   },
   "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Factory: read (public clone); push refused",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: read (public clone); push refused"
+    "home": "SovereignWebsite/Site__Agent__Factory: push (add_repo, 2026-12-04, at Dinis's word in this session)",
+    "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo, 2026-12-03)"
   },
   "wake": "none",
   "state": "working",
-  "updated": "2026-12-03T14:59Z",
+  "updated": "2026-12-04T01:57Z",
   "waiting_on": [
     {
-      "what": "Push access to Site__Agent__Factory (add_repo refused: [Unauthorized Access])",
+      "what": "Dinis's yes for the four Lambda cell requests (IaC work/cl-8.factory-lambda-cells, 1047412)",
       "who": "Dinis",
-      "since": "2026-12-03T14:44Z"
+      "since": "2026-12-03T15:28Z"
     }
   ],
   "read_next": [

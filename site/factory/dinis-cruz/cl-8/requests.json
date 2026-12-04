@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-03T14:59Z",
+  "updated": "2026-12-04T01:57Z",
   "chain": [
     "brief",
     "decision",
@@ -29,6 +29,19 @@
       "address": "jml.agents.sovereignweb.site",
       "iac_branch": "work/cl-8.factory-jml",
       "open": "Checks failed on dbeae47: \"cl-8.factory@dinis may not change policy/abp.json\" (my policy entry, written at Dinis's word)."
+    },
+    {
+      "id": "F-CL8-2",
+      "repository": "AgileCell__Lambda__Base, __Web-Fetch, __Wayback, __Playwright",
+      "for": "cl-8.aws.lambda (drafts Site__Agent__AWS de189fa)",
+      "iac_branch": "work/cl-8.factory-lambda-cells",
+      "commit": "1047412",
+      "chain": {
+        "brief": "done: cl-8.aws.lambda, quoting Dinis in its session ~15:20 and ~15:21 UTC 3 Dec",
+        "decision": "waiting: Dinis's yes in this session",
+        "merge": "waiting",
+        "created": "waiting"
+      }
     }
   ]
 }
