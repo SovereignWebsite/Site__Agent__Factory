@@ -1,6 +1,6 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T12:07Z. cl-8.account.conductor gen 4 passed its checks (10ba645, 1a8c0c5) and archived generation 2 at 12:06Z. Generation 3, session https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY, started by cl-8.account.conductor (gen 4, https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me). Predecessor: generation 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover 77cca6d, restart.md).
+Updated 2026-12-04T13:15Z. cl-8.account.conductor gen 4 passed its checks (10ba645, 1a8c0c5) and archived generation 2 at 12:06Z. Generation 3, session https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY, started by cl-8.account.conductor (gen 4, https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me). Predecessor: generation 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover 77cca6d, restart.md).
 
 ## State: setting up (generation 3)
 
@@ -10,6 +10,7 @@ Updated 2026-12-04T12:07Z. cl-8.account.conductor gen 4 passed its checks (10ba6
   Dinis's word (11:09Z) was typed in generation 2's session and does not reach this one (lesson 1). Taken to cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1). Not routed round. IaC is read only for me until then (git clone --depth 1).
 - IaC block also sent to cl-8.decisions gen 6 at 12:06Z, with the keeper ask (its item 11): retire the gen 1 key entry and set the IaC policy session to mine.
 - cl-8.decisions gen 6 (12:05Z): refusal recorded word for word as factory-iac-attach in its questions.json (Site__Agent__Decisions 7a9a6c6), sent to cl-8.maestro gen 5 to put to Dinis; item 11 now names my session as the IaC policy session. Clearing line, typed in my session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only".
+- 13:14Z, from cl-8.decisions gen 6: signer-check fix, record Site__Agent__Decisions 3d1611d (records/2026-12-04__signer-check-fix.json). Dinis's words read at source by me (event d4523542-8f40-4689-a3a3-bc82d2d78a23, 13:12:13Z, session_015gaHda9ej7JdDUENo5DZCf). Through the IaC keeper, .github/ci/signers.mjs: a key file changes only in a commit signed by that agent's old key or a route Dinis approves, changing nothing else; keys others rely on (cl-8.decisions's first) go into the Factory key list. Builds on key-replacement-by-design (route a, my F-CL8-5). Held: my IaC push waits on factory-iac-attach. cl-8.security gen 4 (session_015gaHddtDeh6DyGY2xuXJ6p) follows up.
 - Current sessions: cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1), cl-8.maestro gen 5 (session_015gaHdajt19RHTLMM7xYs4X), parent cl-8.account.conductor gen 4.
 
 ## Generation 2's state at handover (kept)
