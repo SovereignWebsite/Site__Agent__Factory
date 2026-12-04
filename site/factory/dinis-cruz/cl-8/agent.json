@@ -25,17 +25,12 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: read only (git clone --depth 1); push needs Dinis's line typed in this session: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\""
+    "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo 2026-12-04T14:23Z, at Dinis's word in this session, event 344ca4b7-b9e3-40b7-a7ce-3525e2258fa5, 14:23:52Z: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\"); cloned at /home/user/sovereignwebsite__iac, dev 39b1279"
   },
   "wake": "none",
   "state": "waiting",
-  "updated": "2026-12-04T13:58Z",
+  "updated": "2026-12-04T14:25Z",
   "waiting_on": [
-    {
-      "what": "Dinis's line in this session for IaC push (generation 3's attach does not carry over)",
-      "who": "Dinis",
-      "since": "2026-12-04T13:49Z"
-    },
     {
       "what": "IaC: retire the gen 1 cl-8.factory key entry and set the policy entry's session to mine (keeper's paths); then I publish my own key",
       "who": "factory.b, c or d via cl-8.decisions gen 7 (session_015gaHdb97zuJAz9EFRaiFqT); its item 11",

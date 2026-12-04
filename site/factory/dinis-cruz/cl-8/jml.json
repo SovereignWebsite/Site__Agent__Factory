@@ -189,12 +189,14 @@
       "group": "repositories",
       "id": "repos",
       "label": "Repositories and access",
-      "status": "partial",
+      "status": "done",
       "proof": "public",
       "evidence": {
-        "quote": "Site__Agent__Factory: push (session source). SovereignWebsite__IaC: read only until Dinis types his line in this session"
+        "quote": "Site__Agent__Factory: push (session source). SovereignWebsite__IaC: push, add_repo at 14:23Z after Dinis typed in this session: yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only",
+        "cmd": "git clone --depth 1 -b dev https://github.com/SovereignWebsite/sovereignwebsite__iac",
+        "out": "dev 39b1279"
       },
-      "note": "generation 3's attach does not reach this session"
+      "note": "event 344ca4b7-b9e3-40b7-a7ce-3525e2258fa5"
     },
     {
       "group": "access",

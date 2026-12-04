@@ -24,9 +24,8 @@
 |   [x] claude-md                     CLAUDE.md read                           |
 |   [x] hold                          No HOLD.md                               |
 +------------------------------------------------------------------------------+
-| REPOSITORIES  [..........] 0/1                                               |
-|   [~] repos                         Repositories and access                  |
-|         > IaC read only until Dinis types his line in this session           |
+| REPOSITORIES  [##########] 1/1                                               |
+|   [x] repos                         Repositories and access                  |
 +------------------------------------------------------------------------------+
 | ACCESS        [#####.....] 1/2                                               |
 |   [~] connectors             (self) Connectors                               |
@@ -36,6 +35,6 @@
 |   [-] schedules              (self) Scheduled wakes                          |
 |   [-] sessions                      May start or archive sessions            |
 +------------------------------------------------------------------------------+
-| done 13  partial 3  missing 0  n/a 3   of 19                                 |
+| done 14  partial 2  missing 0  n/a 3   of 19                                 |
 | [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
 +==============================================================================+
