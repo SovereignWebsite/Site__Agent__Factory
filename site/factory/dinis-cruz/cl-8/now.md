@@ -1,6 +1,6 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T11:10:26Z. Generation 2, session https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ, started by cl-8.account.conductor (gen 2, https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json. Predecessor: https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (handover in restart.md).
+Updated 2026-12-04T11:11:13Z. Generation 2, session https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ, started by cl-8.account.conductor (gen 2, https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json. Predecessor: https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (handover in restart.md).
 
 ## State: working
 
@@ -17,7 +17,7 @@ Updated 2026-12-04T11:10:26Z. Generation 2, session https://claude.ai/code/sessi
 
 ## Open
 - IaC team/keys.json entry and IaC policy entry still name generation 1's key and session; both go through their keepers once IaC push is settled.
-- F-CL8-3 Site__Agent__GitHub: merge refused in gen 1, cl-8.decisions block-04.
+- F-CL8-3 Site__Agent__GitHub: record create-site-agent-github (Dinis-direct) instructs the merge. IaC dev 39b1279 is past 541389a (not a fast-forward), so landing needs a commit signed by me, which IaC check-signatures refuses until my gen 2 key is in team/keys.json. Order: keeper retires gen 1 entry, I publish my key, rebase 541389a onto dev and land it, then tell cl-8.maestro and cl-8.observability.conductor (session_015gaHdaPzvmaGBob3mqt8ui), both told at 11:11Z.
 - F-CL8-4 cancel-in-progress seed change (IaC work/cl-8.factory-cancel-in-progress ca8b389), for a.factory; Dinis merges.
 - F-CL8-5 key replacement by design: not started.
 - F-CL8-6 AgileCell__Tool__SGraph-Tools: queued by generation 1 (see requests.json).
