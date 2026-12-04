@@ -3,19 +3,20 @@
   "account": "cl-8",
   "owner": "dinis-cruz",
   "role": "The Factory agent on Dinis's 8th Claude account: prepares cl-8's repository requests for SovereignWebsite__IaC and keeps cl-8's key entries moving. Never creates a repository: the Factory's Org apply pipeline does, on Dinis's merge.",
-  "session": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
-  "started": "2026-12-03T14:43Z",
+  "session": "https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ",
+  "started": "2026-12-04T04:22Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis",
-    "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
-    "basis": "Dinis's word in cl-8.maestro's session, ~14:42 UTC 3 Dec 2026, as relayed: \"can we create a new JML agent ... you need to create a factory agent here. And also you need to create a decision agent\""
+    "agent": "cl-8.account.conductor@dinis (gen 2)",
+    "session": "https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L",
+    "basis": "Site__Agent__Decisions records/2026-12-04__parent-starts.json (Dinis, 04:09:20Z 4 Dec 2026, in cl-8.maestro's session) and records/2026-12-04__recycle-starters-final.json"
   },
   "reports_to": "cl-8.maestro@dinis",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "key": {
-    "fingerprint": "sha256:d00805b2e13e455d",
-    "signing_fingerprint": "sha256:cfaa6ea8d3f33f62",
+    "fingerprint": "sha256:55370f35da017108",
+    "signing_fingerprint": "sha256:31424160bf7089d6",
     "file": "site/keys/cl-8.factory.json",
+    "swap": "public file sent to generation 1, which commits the swap signed with its old key (sha256:cfaa6ea8d3f33f62), old file kept as retired",
     "in_team_keys_json": false
   },
   "policy": {
@@ -23,13 +24,28 @@
     "note": "written at Dinis's word in this session; IaC Checks refuses it until the policy-paths rule allows it"
   },
   "repositories": {
-    "home": "SovereignWebsite/Site__Agent__Factory: push (add_repo, 2026-12-04, at Dinis's word in this session)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo, 2026-12-03)"
+    "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
+    "project": "SovereignWebsite/SovereignWebsite__IaC: read only; add_repo push refused 2026-12-04T04:20Z, with cl-8.decisions gen 3"
   },
   "wake": "none",
-  "state": "handover",
-  "updated": "2026-12-04T03:15Z",
+  "state": "working",
+  "updated": "2026-12-04T04:22Z",
   "waiting_on": [
+    {
+      "what": "Key swap commit of site/keys/cl-8.factory.json, signed with the old key",
+      "who": "cl-8.factory gen 1 (session_015gaHddopy7Uj8n2ps4xuff)",
+      "since": "2026-12-04T04:22Z"
+    },
+    {
+      "what": "IaC push attach refused: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\"",
+      "who": "cl-8.decisions gen 3 (session_015gaHdbUu8WvPme2i3fmRib)",
+      "since": "2026-12-04T04:22Z"
+    },
+    {
+      "what": "IaC team/keys.json entry and policy entry to name gen 2 session and key, through their keepers",
+      "who": "keepers, after the IaC attach",
+      "since": "2026-12-04T04:22Z"
+    },
     {
       "what": "Merge of Site__Agent__GitHub (IaC work/cl-8.factory-github-agent 541389a) into dev: my session's check refuses it; cl-8.decisions block-04",
       "who": "cl-8.decisions",
@@ -45,13 +61,11 @@
     "now.md",
     "requests.json",
     "role.md",
-    "restart.md",
-    "jml.txt"
+    "jml.txt",
+    "restart.md"
   ],
   "reports_to_home": "https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8",
   "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time.",
-  "handover": {
-    "reason": "context over the 250k rule (557k at 03:15Z)",
-    "at": "2026-12-04T03:15Z"
-  }
+  "generation": 2,
+  "predecessor": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff"
 }

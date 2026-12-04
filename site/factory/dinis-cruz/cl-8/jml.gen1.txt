@@ -1,0 +1,42 @@
++==============================================================================+
+| AGENT JML  JOINER  cl-8.factory@dinis                                        |
+| account cl-8   at 2026-12-03T14:45Z                                          |
+| https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff                      |
++==============================================================================+
+| IDENTITY      [########..] 4/5                                               |
+|   [x] name                     Name as signed and session title              |
+|   [x] session                  Session                                       |
+|   [~] key-published            Own signing key published                     |
+|         > key file committed alone in 32a90d3, not pushed; not in IaC team/k |
+|   [x] signing-verified         My commits verify against my key              |
+|   [x] area                     Area files and index entry                    |
++------------------------------------------------------------------------------+
+| MANDATE       [##########] 4/4                                               |
+|   [x] instructs                Who instructs                                 |
+|   [x] mandate           (self) The words that started me                     |
+|   [x] reports-to               Who I report to                               |
+|   [x] role                     Role, does and never                          |
++------------------------------------------------------------------------------+
+| POLICY        [########..] 3/4                                               |
+|   [x] abp                      ABP in force                                  |
+|   [~] grant                    My role in the ABP                            |
+|         > Factory site: keeper by the start prompt, not named. IaC: unidenti |
+|   [x] claude-md                CLAUDE.md read                                |
+|   [x] hold                     No HOLD.md                                    |
++------------------------------------------------------------------------------+
+| REPOSITORIES  [..........] 0/1                                               |
+|   [~] repos                    Repositories and access                       |
+|         > no push anywhere yet                                               |
++------------------------------------------------------------------------------+
+| ACCESS        [########..] 4/5                                               |
+|   [~] connectors        (self) Connectors                                    |
+|         > attached, none used, none granted                                  |
+|   [x] secrets           (self) Secrets held                                  |
+|   [-] vaults            (self) Vaults                                        |
+|   [-] schedules         (self) Scheduled wakes                               |
+|         > list_triggers not called: the brief forbids changing scheduled tas |
+|   [-] sessions                 May start or archive sessions                 |
++------------------------------------------------------------------------------+
+| done 12  partial 4  missing 0  n/a 3   of 19                                 |
+| [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
++==============================================================================+

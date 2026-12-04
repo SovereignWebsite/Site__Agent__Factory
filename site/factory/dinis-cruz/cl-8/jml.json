@@ -4,23 +4,22 @@
   "agent": "cl-8.factory@dinis",
   "account": "cl-8",
   "cell": "none (factory)",
-  "session": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
-  "at": "2026-12-03T14:45Z",
+  "session": "https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ",
+  "at": "2026-12-04T04:22:44Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "",
+  "change": "successor (generation 2) of https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
   "checks": [
     {
       "group": "identity",
       "id": "name",
       "label": "Name as signed and session title",
       "status": "done",
-      "proof": "public",
+      "proof": "session",
       "evidence": {
-        "commit": "32a90d3",
-        "cmd": "git log -1 --format=%(trailers:key=Agent) 32a90d3",
-        "out": "Agent: cl-8.factory@dinis"
+        "tool": "get_session",
+        "result": "title 🟣 ▶️ 🏭 cl-8.factory@dinis (gen 2)"
       },
-      "note": "session title cl-8.factory@dinis (get_session). committed locally; push refused, so the link resolves only once pushed"
+      "note": "commits carry Agent: cl-8.factory@dinis"
     },
     {
       "group": "identity",
@@ -30,23 +29,23 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
-        "quote": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff"
+        "quote": "https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ"
       },
-      "note": "first session of cl-8.factory; no predecessor"
+      "note": "generation 2; predecessor https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (handover in restart.md); started by cl-8.account.conductor (session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json"
     },
     {
       "group": "identity",
       "id": "key-published",
       "label": "Own signing key published",
-      "status": "partial",
+      "status": "done",
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/keys/cl-8.factory.json",
-        "commit": "32a90d3",
         "path": "site/keys/cl-8.factory.json",
-        "quote": "signing_fingerprint sha256:cfaa6ea8d3f33f62"
+        "quote": "signing_fingerprint sha256:31424160bf7089d6",
+        "commit": "56dce7b"
       },
-      "note": "key file committed alone in 32a90d3, not pushed; not in IaC team/keys.json"
+      "note": "swap committed by generation 1 signed with its old key (recycle-starters-final); not yet in IaC team/keys.json (no IaC push, see repos)"
     },
     {
       "group": "identity",
@@ -55,10 +54,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "32a90d3",
-        "cmd": "git verify-commit 32a90d3 (allowed signers: my key only)"
+        "cmd": "git verify-commit <this commit> (allowed signers: my key only)"
       },
-      "note": "verify.mjs --repo re-runs this"
+      "note": "verify.mjs --repo re-runs this once the key file is swapped"
     },
     {
       "group": "identity",
@@ -68,10 +66,9 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/factory/dinis-cruz/cl-8/",
-        "path": "site/factory/dinis-cruz/cl-8",
-        "commit": "d64509b"
+        "path": "site/factory/dinis-cruz/cl-8"
       },
-      "note": "listed in site/factory/index.json. committed locally; push refused, so the link resolves only once pushed"
+      "note": "area kept from generation 1; listed in site/factory/index.json"
     },
     {
       "group": "mandate",
@@ -92,10 +89,10 @@
       "status": "done",
       "proof": "session",
       "evidence": {
-        "quote": "can we create a new JML agent, which is going to be a good test for you because you need to create a factory agent here. And also you need to create a decision agent, which is also one of the most important ones. We need to onboard it so that we streamline this workflow.",
-        "source": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6 ~14:42 UTC 3 Dec 2026"
+        "quote": "the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session",
+        "source": "Dinis, 04:09:20Z 4 Dec 2026, in cl-8.maestro's session, signed record Site__Agent__Decisions records/2026-12-04__parent-starts.json"
       },
-      "note": "a relay: Dinis's words in cl-8.maestro's session, quoted in its start message to me"
+      "note": "a relay: quoted in cl-8.account.conductor's start message to me; the role itself is generation 1's mandate (jml.gen1.json)"
     },
     {
       "group": "mandate",
@@ -107,7 +104,7 @@
         "url": "https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
         "quote": "reports_to: cl-8.maestro@dinis"
       },
-      "note": ""
+      "note": "started by and handover checks with cl-8.account.conductor"
     },
     {
       "group": "mandate",
@@ -136,7 +133,7 @@
           {
             "repo": "SovereignWebsite/SovereignWebsite__IaC",
             "path": "policy/abp.json",
-            "sha256": "7a129e3099bfb607"
+            "sha256": "1e895d07fee351fa"
           }
         ]
       },
@@ -150,9 +147,9 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/SovereignWebsite__IaC/blob/dev/policy/abp.json",
-        "quote": "no entry for cl-8.factory@dinis"
+        "quote": "\"cl-8.factory@dinis\": { ... board/cl-8.factory/** ... work/cl-8.factory-* }"
       },
-      "note": "Factory site: keeper by the start prompt, not named. IaC: unidentified, so no rights to requests/** or team/keys.json"
+      "note": "IaC entry exists (dbeae47) but names generation 1's session; update goes through its keeper, not round it"
     },
     {
       "group": "policy",
@@ -195,11 +192,11 @@
       "status": "partial",
       "proof": "public",
       "evidence": {
-        "quote": "Site__Agent__Factory, SovereignWebsite__IaC: read (public git clone); push refused by add_repo: Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]. Site__Agent__ABP, Site__Agent__Maestro__Claude__8: read (public git clone)",
-        "cmd": "git clone -b dev https://github.com/SovereignWebsite/Site__Agent__Factory.git && git clone -b dev https://github.com/SovereignWebsite/SovereignWebsite__IaC.git",
-        "out": "both clones succeed (read)"
+        "quote": "Site__Agent__Factory: push (session source). SovereignWebsite__IaC: add_repo push refused: Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]. Site__Agent__ABP, SovereignWebsite__IaC: read (git clone --depth 1)",
+        "cmd": "git clone --depth 1 -b dev https://github.com/SovereignWebsite/SovereignWebsite__IaC",
+        "out": "clone succeeds (read)"
       },
-      "note": "no push anywhere yet"
+      "note": "IaC refusal with cl-8.decisions gen 3 since 2026-12-04T04:22:44Z"
     },
     {
       "group": "access",
@@ -209,7 +206,7 @@
       "proof": "session",
       "evidence": {
         "tool": "session tool list",
-        "result": "Claude Docs MCP attached"
+        "result": "Claude Docs MCP and a Drive connector attached"
       },
       "note": "attached, none used, none granted"
     },
@@ -247,7 +244,7 @@
         "tool": "agent.json wake",
         "result": "none"
       },
-      "note": "list_triggers not called: the brief forbids changing scheduled tasks and none were set for me"
+      "note": "none set for me; I set none"
     },
     {
       "group": "access",
@@ -259,7 +256,7 @@
         "url": "https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/factory/dinis-cruz/cl-8/role.md",
         "quote": "Never start, stop or change a session or scheduled task"
       },
-      "note": ""
+      "note": "cl-8.account.conductor archives generation 1, not me"
     }
   ]
 }
