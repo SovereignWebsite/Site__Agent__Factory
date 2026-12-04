@@ -1,8 +1,8 @@
 +==============================================================================+
-| AGENT JML  JOINER  cl-8.factory@dinis (gen 3)                                |
-| account cl-8   at 2026-12-04T12:05:05Z                                       |
-| https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY                      |
-| predecessor https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ          |
+| AGENT JML  JOINER  cl-8.factory@dinis (gen 4)                                |
+| account cl-8   at 2026-12-04T13:55:00Z                                       |
+| https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd                      |
+| predecessor https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY          |
 +==============================================================================+
 | IDENTITY      [##########] 5/5                                               |
 |   [x] name                   (self) Name as signed and session title         |
@@ -24,8 +24,9 @@
 |   [x] claude-md                     CLAUDE.md read                           |
 |   [x] hold                          No HOLD.md                               |
 +------------------------------------------------------------------------------+
-| REPOSITORIES  [##########] 1/1                                               |
-|   [x] repos                         Repositories and access                  |
+| REPOSITORIES  [..........] 0/1                                               |
+|   [~] repos                         Repositories and access                  |
+|         > IaC read only until Dinis types his line in this session           |
 +------------------------------------------------------------------------------+
 | ACCESS        [#####.....] 1/2                                               |
 |   [~] connectors             (self) Connectors                               |
@@ -35,6 +36,6 @@
 |   [-] schedules              (self) Scheduled wakes                          |
 |   [-] sessions                      May start or archive sessions            |
 +------------------------------------------------------------------------------+
-| done 14  partial 2  missing 0  n/a 3   of 19                                 |
+| done 13  partial 3  missing 0  n/a 3   of 19                                 |
 | [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
 +==============================================================================+

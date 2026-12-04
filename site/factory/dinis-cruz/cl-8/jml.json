@@ -4,10 +4,10 @@
   "agent": "cl-8.factory@dinis",
   "account": "cl-8",
   "cell": "none (factory)",
-  "session": "https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY",
-  "at": "2026-12-04T12:05:05Z",
+  "session": "https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd",
+  "at": "2026-12-04T13:55Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "successor (generation 3) of https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover 77cca6d, restart.md)",
+  "change": "successor (generation 4) of https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY (handover 97c32f3, restart.md)",
   "checks": [
     {
       "group": "identity",
@@ -17,7 +17,7 @@
       "proof": "session",
       "evidence": {
         "tool": "get_session",
-        "result": "title 🟣 ▶️ 🏭 cl-8.factory@dinis (gen 3)"
+        "result": "title 🟣 ▶️ 🏭 cl-8.factory@dinis (gen 4)"
       },
       "note": "commits carry Agent: cl-8.factory@dinis"
     },
@@ -29,9 +29,9 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
-        "quote": "https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY"
+        "quote": "https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd"
       },
-      "note": "generation 3; predecessor https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover in restart.md, 77cca6d); started by cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (checked by me at source)"
+      "note": "generation 4; predecessor https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY (handover in restart.md, 97c32f3); started by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (checked by me at source)"
     },
     {
       "group": "identity",
@@ -42,10 +42,10 @@
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/keys/cl-8.factory.json",
         "path": "site/keys/cl-8.factory.json",
-        "quote": "signing_fingerprint sha256:ac842e8520d731c5",
-        "commit": "10ba645"
+        "quote": "signing_fingerprint sha256:49602ec799e5ffcd",
+        "commit": "11af0ac"
       },
-      "note": "swap committed by generation 2 signed with its key (verified against site/keys/retired/cl-8.factory.gen2.json alone); file byte-identical to mine; not yet in IaC team/keys.json"
+      "note": "swap committed by generation 3 signed with its key; not yet in IaC team/keys.json"
     },
     {
       "group": "identity",
@@ -68,7 +68,7 @@
         "url": "https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/factory/dinis-cruz/cl-8/",
         "path": "site/factory/dinis-cruz/cl-8"
       },
-      "note": "area kept from generations 1 and 2 (jml.gen1.*, jml.gen2.*); listed in site/factory/index.json"
+      "note": "area kept from generations 1 to 3 (jml.gen1.* to jml.gen3.*); listed in site/factory/index.json"
     },
     {
       "group": "mandate",
@@ -92,7 +92,7 @@
         "quote": "the conductor is the one that should start the agents ... the conductor can then make sure that the agent got recycled fine, and then is the one that can do the final checks, and then is the one that can archive a session",
         "source": "Dinis, 04:09:20Z 4 Dec 2026, in cl-8.maestro's session, signed record Site__Agent__Decisions records/2026-12-04__parent-starts.json"
       },
-      "note": "relay: quoted in cl-8.account.conductor gen 4's start message to me; I read the record at source (Site__Agent__Decisions dev)"
+      "note": "relay: cl-8.account.conductor gen 5's start message; I read the record at source (Site__Agent__Decisions dev c9a7fed)"
     },
     {
       "group": "mandate",
@@ -189,14 +189,12 @@
       "group": "repositories",
       "id": "repos",
       "label": "Repositories and access",
-      "status": "done",
+      "status": "partial",
       "proof": "public",
       "evidence": {
-        "quote": "Site__Agent__Factory: push (session source). SovereignWebsite__IaC: push, add_repo at 13:24Z after Dinis typed in this session: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\"",
-        "cmd": "git clone --depth 1 -b dev https://github.com/SovereignWebsite/sovereignwebsite__iac",
-        "out": "dev 39b1279"
+        "quote": "Site__Agent__Factory: push (session source). SovereignWebsite__IaC: read only until Dinis types his line in this session"
       },
-      "note": "refusal at 12:05Z cleared by Dinis in this session"
+      "note": "generation 3's attach does not reach this session"
     },
     {
       "group": "access",
@@ -256,7 +254,7 @@
         "url": "https://github.com/SovereignWebsite/Site__Agent__Factory/blob/dev/site/factory/dinis-cruz/cl-8/role.md",
         "quote": "Never start, stop or change a session or scheduled task"
       },
-      "note": "cl-8.account.conductor archives generation 2, not me"
+      "note": "cl-8.account.conductor archives generation 3, not me"
     }
   ]
 }

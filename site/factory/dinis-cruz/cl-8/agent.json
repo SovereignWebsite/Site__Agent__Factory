@@ -3,20 +3,20 @@
   "account": "cl-8",
   "owner": "dinis-cruz",
   "role": "The Factory agent on Dinis's 8th Claude account: prepares cl-8's repository requests for SovereignWebsite__IaC and keeps cl-8's key entries moving. Never creates a repository: the Factory's Org apply pipeline does, on Dinis's merge.",
-  "session": "https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY",
-  "started": "2026-12-04T12:05Z",
+  "session": "https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd",
+  "started": "2026-12-04T13:49Z",
   "started_by": {
-    "agent": "cl-8.account.conductor@dinis (gen 4)",
-    "session": "https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP",
-    "basis": "Site__Agent__Decisions records/2026-12-04__parent-starts.json (Dinis, 04:09:20Z 4 Dec 2026, in cl-8.maestro's session), read at source by me"
+    "agent": "cl-8.account.conductor@dinis (gen 5)",
+    "session": "https://claude.ai/code/session_015gaHdc2LVRxQFYUF97v8ap",
+    "basis": "Site__Agent__Decisions records/2026-12-04__parent-starts.json (Dinis, 04:09:20Z 4 Dec 2026, in cl-8.maestro's session), read at source by me (Site__Agent__Decisions dev c9a7fed)"
   },
   "reports_to": "cl-8.maestro@dinis",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "key": {
-    "fingerprint": "sha256:d62d6153ed180539",
-    "signing_fingerprint": "sha256:ac842e8520d731c5",
+    "fingerprint": "sha256:4ec7ec0765ac0fa6",
+    "signing_fingerprint": "sha256:49602ec799e5ffcd",
     "file": "site/keys/cl-8.factory.json",
-    "swap": "committed by generation 2 in 10ba645, signed with its key (sha256:31424160bf7089d6, verified), its file kept at site/keys/retired/cl-8.factory.gen2.json",
+    "swap": "committed by generation 3 in 11af0ac, signed with its key (sha256:ac842e8520d731c5, verified against it alone), its file kept at site/keys/retired/cl-8.factory.gen3.json; committed file byte-identical to mine",
     "in_team_keys_json": false
   },
   "policy": {
@@ -25,20 +25,20 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo 2026-12-04T13:24Z, at Dinis's word in this session: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\")"
+    "project": "SovereignWebsite/SovereignWebsite__IaC: read only (git clone --depth 1); push needs Dinis's line typed in this session: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\""
   },
   "wake": "none",
-  "state": "handover",
-  "updated": "2026-12-04T13:47Z",
+  "state": "setting up",
+  "updated": "2026-12-04T13:55Z",
   "waiting_on": [
     {
-      "what": "Answer on making SovereignWeb-Site/Site__Factory public (Dinis's ask)",
-      "who": "cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb)",
-      "since": "2026-12-04T13:25Z"
+      "what": "Dinis's line in this session for IaC push (generation 3's attach does not carry over)",
+      "who": "Dinis",
+      "since": "2026-12-04T13:49Z"
     },
     {
       "what": "IaC: retire the gen 1 cl-8.factory key entry and set the policy entry's session to mine (keeper's paths); then I publish my own key",
-      "who": "factory.b, c or d via cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1); its For Dinis item 11",
+      "who": "factory.b, c or d via cl-8.decisions gen 7 (session_015gaHdb97zuJAz9EFRaiFqT); its item 11",
       "since": "2026-12-04T11:09Z"
     },
     {
@@ -61,16 +61,15 @@
   ],
   "reports_to_home": "https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8",
   "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time.",
-  "generation": 3,
-  "predecessor": "https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ",
+  "generation": 4,
+  "predecessor": "https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY",
   "parent_conductor": {
     "agent": "cl-8.account.conductor@dinis (gen 5)",
     "session": "https://claude.ai/code/session_015gaHdc2LVRxQFYUF97v8ap",
     "since": "2026-12-04T13:04Z"
   },
   "handover": {
-    "reason": "context about 240k, at the 250k rule",
-    "at": "2026-12-04T13:47Z",
-    "restart": "restart.md"
+    "from": "generation 3, restart.md (97c32f3)",
+    "at": "2026-12-04T13:47Z"
   }
 }
