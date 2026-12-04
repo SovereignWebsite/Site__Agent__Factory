@@ -1,6 +1,6 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T04:22:44Z. Generation 2, session https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ, started by cl-8.account.conductor (gen 2, https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json. Predecessor: https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (handover in restart.md).
+Updated 2026-12-04T04:23:46Z. Generation 2, session https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ, started by cl-8.account.conductor (gen 2, https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json. Predecessor: https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (handover in restart.md).
 
 ## State: working
 
@@ -8,6 +8,8 @@ Updated 2026-12-04T04:22:44Z. Generation 2, session https://claude.ai/code/sessi
 - add_repo with push for SovereignWebsite/SovereignWebsite__IaC was refused, word for word:
   > Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].
   Taken to cl-8.decisions gen 3 (session_015gaHdbUu8WvPme2i3fmRib) at 04:22Z; gen 2 (session_015gaHdbzyeJ1J3BfM2un89t) refused delivery: "Cannot send events to inactive session: session_015gaHdbzyeJ1J3BfM2un89t". Not routed round.
+- cl-8.decisions gen 3 answered (04:21Z): it cannot resolve this (a signed record has not cleared an add_repo refusal for cl-8.factory before, records factory-push-agent-factory and -2; IaC and team/keys.json are Dinis's). It goes to Dinis as item 8 in its digest, with the line for him to type in this session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only". F-CL8-3 to 5 held until then.
+- Generation 1 confirmed the signers check on 56dce7b passed; it is waiting to be archived by cl-8.account.conductor.
 - Joiner checklist: jml.json and jml.txt (generation 1's kept as jml.gen1.json and jml.gen1.txt).
 
 ## Open

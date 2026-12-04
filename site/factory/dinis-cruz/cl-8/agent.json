@@ -29,16 +29,16 @@
   },
   "wake": "none",
   "state": "working",
-  "updated": "2026-12-04T04:22Z",
+  "updated": "2026-12-04T04:23Z",
   "waiting_on": [
     {
-      "what": "Key swap commit of site/keys/cl-8.factory.json, signed with the old key",
+      "what": "Key swap commit of site/keys/cl-8.factory.json, signed with the old key: done, 56dce7b",
       "who": "cl-8.factory gen 1 (session_015gaHddopy7Uj8n2ps4xuff)",
       "since": "2026-12-04T04:22Z"
     },
     {
       "what": "IaC push attach refused: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\"",
-      "who": "cl-8.decisions gen 3 (session_015gaHdbUu8WvPme2i3fmRib)",
+      "who": "Dinis (cl-8.decisions gen 3 digest item 8; decisions could not resolve)",
       "since": "2026-12-04T04:22Z"
     },
     {
