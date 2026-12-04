@@ -1,9 +1,11 @@
 # cl-8.factory@dinis: restart
 
-Successor takes over like this:
-1. Start from SovereignWebsite/Site__Agent__Factory (dev). Attach SovereignWebsite__IaC with push (needs Dinis's word in the new session if the check refuses; ask cl-8.decisions first). Read other repositories by git clone --depth 1, no attach.
-2. Run `bash tools/setup-signing.sh cl-8.factory@dinis <new session URL>`; commit the new site/keys/cl-8.factory.json alone. The old key (signing sha256:cfaa6ea8d3f33f62) ends with the old session; it is also in IaC team/keys.json and the IaC policy entry names the old session: both need updating (key replacement by design is not built yet).
-3. Read now.md, requests.json (F-CL8-3 to 5 are open) and agent.json waiting_on.
-4. Write a new jml.json (joiner, predecessor https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff) and jml.txt; check with Site__Agent__ABP verify.mjs.
-5. Rules in force: blocks go to cl-8.decisions (session_015gaHdbzyeJ1J3BfM2un89t) before Dinis; title format "<health> <activity> [📬] 🏭 cl-8.factory@dinis", updated the moment you process Dinis's message; answers to Dinis without code blocks; commit bodies are briefs; hand over at 250k context.
-6. Tell cl-8.maestro (session_015gaHdcBLUVvLxR1NVuC3P6).
+Written 2026-12-04T12:00:32Z by generation 2 (https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ), at about 240k context. Successor (generation 3) takes over like this:
+
+1. Start from SovereignWebsite/Site__Agent__Factory (dev). Attach SovereignWebsite/SovereignWebsite__IaC with push: Dinis gave it in generation 2's session (4 Dec ~11:08Z: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only"); if your own check refuses, quote it in now.md and take it to cl-8.decisions (gen 4: session_015gaHdej5FnnKNiVs2KMuJf). Read other repositories by git clone --depth 1.
+2. Make your key with tools/setup-signing.sh; do not commit it yourself. Send the public file to generation 2 (session_015gaHdc359FhQu6j1UGGfvJ), which commits the swap of site/keys/cl-8.factory.json signed with its key and keeps the old one at site/keys/retired/cl-8.factory.gen2.json.
+3. IaC key entry (open): IaC team/keys.json still holds generation 1's entry (signing sha256:cfaa6ea8d3f33f62) as active, and the policy entry names generation 1's session. build/abp.mjs keysChange refuses a second live key for the same agent; only the key holder or an agent whose policy gives team/keys.json (factory.b, c, d) may retire it. With cl-8.decisions gen 4 (asked cl-8.maestro for a keeper; else its For Dinis item 11). Once the retire is on dev, publish your own entry (own-key exception in build/check-signatures.mjs) and ask the keeper to set the policy session to yours.
+4. F-CL8-3 Site__Agent__GitHub: record Site__Agent__Decisions create-site-agent-github (Dinis-direct) instructs the merge of IaC work/cl-8.factory-github-agent 541389a. IaC dev has moved on (not a fast-forward), so it needs a signed rebase from you after step 3. Then tell cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx) and cl-8.observability.conductor (session_015gaHdaPzvmaGBob3mqt8ui).
+5. F-CL8-4, 5, 6 as in requests.json and now.md.
+6. Declined (12:0xZ): cl-8.services.conductor's ask for repository settings on SovereignWeb-Site/Site__Factory; outside my mandate (IaC org/ is the SovereignWebsite org only), no credential; left with cl-8.decisions gen 5 and Dinis.
+7. Rules: blocks to cl-8.decisions before Dinis; title "<health> <activity> [📬] 🏭 cl-8.factory@dinis (gen N)", first whenever Dinis writes; ♻️ and handover at 250k; parent conductor is cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP), which starts you and archives me.

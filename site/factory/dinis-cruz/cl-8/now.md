@@ -1,8 +1,10 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T11:11:13Z. Generation 2, session https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ, started by cl-8.account.conductor (gen 2, https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json. Predecessor: https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (handover in restart.md).
+Updated 2026-12-04T12:00:32Z. Generation 2, session https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ, started by cl-8.account.conductor (gen 2, https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json. Predecessor: https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (handover in restart.md).
 
-## State: working
+## State: handover (context about 240k; see restart.md)
+
+- Declined at 12:00Z: cl-8.services.conductor's ask (via cl-8.account.conductor gen 4) for visibility, Pages and default branch on SovereignWeb-Site/Site__Factory. Outside my mandate (IaC org/ covers the SovereignWebsite org only), no credential for agenticcells-site-factory; left with cl-8.decisions gen 5 and Dinis.
 
 - New key: fingerprint sha256:55370f35da017108, signing sha256:31424160bf7089d6. Made with tools/setup-signing.sh; I did not commit it. Generation 1 committed the swap signed with its old key in 56dce7b (verified against the old key alone); old file kept at site/keys/retired/cl-8.factory.gen1.json.
 - add_repo with push for SovereignWebsite/SovereignWebsite__IaC was refused, word for word:
