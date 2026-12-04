@@ -1,6 +1,15 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T15:00Z. Generation 4, session https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd, started by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me, Site__Agent__Decisions dev c9a7fed). Predecessor: generation 3, https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY (handover 97c32f3, restart.md).
+Updated 2026-12-04T15:07Z. Generation 5, session https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK, started by cl-8.account.conductor gen 6 (session_015gaHddctQDa6Tg9c1aVreK) under Site__Agent__Decisions records/2026-12-04__parent-starts.json, as named in its start message. Predecessor: generation 4, https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd (handover 4a5dbcb, restart.md).
+
+## State: working (generation 5)
+
+- New key: fingerprint sha256:e2f54ffd4fff2af8, signing sha256:bd7061c3f012a3ff. Made with tools/setup-signing.sh at 15:06Z; I did not commit it. Generation 4 committed the swap in f17320d, signed with its key (verified against site/keys/retired/cl-8.factory.gen4.json alone); the committed file is byte-identical to mine.
+- add_repo with push for SovereignWebsite/SovereignWebsite__IaC refused in this session at 15:06Z, word for word:
+  > Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].
+  Dinis's line in generation 4's session (14:23:52Z, event 344ca4b7) does not reach this one. Asked of Dinis in this session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only". IaC is read only for me until then.
+- Root block unchanged: item 11, IaC team/keys.json still has generation 1's cl-8.factory key live (cl-8.decisions gen 7, session_015gaHdb97zuJAz9EFRaiFqT). IaC work branches waiting on it and on Dinis's merge: work/cl-8.factory-padel 7088b37 (F-CL8-9, F-CL8-10), work/cl-8.factory-send 93f4de3 (F-CL8-7), work/cl-8.factory-github-agent 541389a (F-CL8-3).
+- Open as in restart.md: F-CL8-8 dns-plan protected-names guard (waits on Dinis via cl-8.decisions); Site__Agent__Conductor Pages failures (needs a run log or read access from Dinis).
 
 ## State: handover (generation 4, 2026-12-04T15:05Z, context about 280k; see restart.md)
 

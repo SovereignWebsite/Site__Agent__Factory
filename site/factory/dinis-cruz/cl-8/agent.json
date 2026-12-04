@@ -3,20 +3,20 @@
   "account": "cl-8",
   "owner": "dinis-cruz",
   "role": "The Factory agent on Dinis's 8th Claude account: prepares cl-8's repository requests for SovereignWebsite__IaC and keeps cl-8's key entries moving. Never creates a repository: the Factory's Org apply pipeline does, on Dinis's merge.",
-  "session": "https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd",
-  "started": "2026-12-04T13:49Z",
+  "session": "https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK",
+  "started": "2026-12-04T15:05Z",
   "started_by": {
-    "agent": "cl-8.account.conductor@dinis (gen 5)",
-    "session": "https://claude.ai/code/session_015gaHdc2LVRxQFYUF97v8ap",
-    "basis": "Site__Agent__Decisions records/2026-12-04__parent-starts.json (Dinis, 04:09:20Z 4 Dec 2026, in cl-8.maestro's session), read at source by me (Site__Agent__Decisions dev c9a7fed)"
+    "agent": "cl-8.account.conductor@dinis (gen 6)",
+    "session": "https://claude.ai/code/session_015gaHddctQDa6Tg9c1aVreK",
+    "basis": "Site__Agent__Decisions records/2026-12-04__parent-starts.json, as named in its start message; predecessor gen 4 (session_015gaHdcsLHCH4yFsxKTpVfd), restart.md 4a5dbcb"
   },
   "reports_to": "cl-8.maestro@dinis",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "key": {
-    "fingerprint": "sha256:4ec7ec0765ac0fa6",
-    "signing_fingerprint": "sha256:49602ec799e5ffcd",
+    "fingerprint": "sha256:e2f54ffd4fff2af8",
+    "signing_fingerprint": "sha256:bd7061c3f012a3ff",
     "file": "site/keys/cl-8.factory.json",
-    "swap": "committed by generation 3 in 11af0ac, signed with its key (sha256:ac842e8520d731c5, verified against it alone), its file kept at site/keys/retired/cl-8.factory.gen3.json; committed file byte-identical to mine",
+    "swap": "committed by generation 4 in f17320d, signed with its key (verified against site/keys/retired/cl-8.factory.gen4.json alone); committed file byte-identical to mine",
     "in_team_keys_json": false
   },
   "policy": {
@@ -25,11 +25,11 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo 2026-12-04T14:23Z, at Dinis's word in this session, event 344ca4b7-b9e3-40b7-a7ce-3525e2258fa5, 14:23:52Z: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\"); cloned at /home/user/sovereignwebsite__iac, dev 39b1279"
+    "project": "SovereignWebsite/SovereignWebsite__IaC: not attached in generation 5. add_repo push refused 2026-12-04T15:06Z: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Needs Dinis's line in this session."
   },
   "wake": "none",
-  "state": "handover",
-  "updated": "2026-12-04T15:05Z",
+  "state": "working",
+  "updated": "2026-12-04T15:07Z",
   "waiting_on": [
     {
       "what": "IaC: retire the gen 1 cl-8.factory key entry and set the policy entry's session to mine (keeper's paths); then I publish my own key",
@@ -56,7 +56,7 @@
   ],
   "reports_to_home": "https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8",
   "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time.",
-  "generation": 4,
+  "generation": 5,
   "predecessor": "https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY",
   "parent_conductor": {
     "agent": "cl-8.account.conductor@dinis (gen 6)",
