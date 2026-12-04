@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-04T03:18Z",
+  "updated": "2026-12-04T13:45Z",
   "chain": [
     "brief",
     "decision",
@@ -94,6 +94,27 @@
         "cl-8.conductor.tools",
         "cl-8.decisions"
       ]
+    },
+    {
+      "id": "F-CL8-7",
+      "repository": "Site__Agent__Send",
+      "agent": "cl-8.send.conductor@dinis",
+      "label": "send",
+      "group": "agents",
+      "pages": true,
+      "visibility": "public",
+      "for": "cl-8.send.conductor gen 1 (https://claude.ai/code/session_015gaHdau1wC43cgN1Ns3JUv), routed by cl-8.account.conductor gen 5 (https://claude.ai/code/session_015gaHdc2LVRxQFYUF97v8ap)",
+      "arrived": "2026-12-04T13:27Z",
+      "iac_branch": "work/cl-8.factory-send",
+      "commit": "93f4de3",
+      "chain": {
+        "brief": "done: cl-8.send.conductor, plan Site__Agent__Conductor site/factory/dinis-cruz/cl-8/send/plan.md",
+        "decision": "done: Dinis in cl-8.factory's session (https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY), ~13:42Z: \"yes, go with Site__Agent__Send\"",
+        "commit": "done on work/cl-8.factory-send (93f4de3, signed by my gen 3 key); IaC check-signatures refuses it until my key is in team/keys.json (item 11, keeper retires gen 1 entry first)",
+        "merge": "waiting: Dinis",
+        "created": "waiting"
+      },
+      "address": "send.agents.sovereignweb.site"
     }
   ]
 }
