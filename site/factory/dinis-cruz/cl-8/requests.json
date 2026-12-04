@@ -114,7 +114,8 @@
         "merge": "waiting: Dinis",
         "created": "waiting"
       },
-      "address": "send.agents.sovereignweb.site"
+      "address": "send.agents.sovereignweb.site",
+      "record": "Site__Agent__Decisions 39a2c0f, records/2026-12-04__send-home.json (signed)"
     }
   ]
 }
