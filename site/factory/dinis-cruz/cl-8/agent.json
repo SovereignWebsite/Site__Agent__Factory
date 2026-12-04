@@ -3,20 +3,20 @@
   "account": "cl-8",
   "owner": "dinis-cruz",
   "role": "The Factory agent on Dinis's 8th Claude account: prepares cl-8's repository requests for SovereignWebsite__IaC and keeps cl-8's key entries moving. Never creates a repository: the Factory's Org apply pipeline does, on Dinis's merge.",
-  "session": "https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK",
-  "started": "2026-12-04T15:05Z",
+  "session": "https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ",
+  "started": "2026-12-04T21:34Z",
   "started_by": {
-    "agent": "cl-8.account.conductor@dinis (gen 6)",
-    "session": "https://claude.ai/code/session_015gaHddctQDa6Tg9c1aVreK",
-    "basis": "Site__Agent__Decisions records/2026-12-04__parent-starts.json, as named in its start message; predecessor gen 4 (session_015gaHdcsLHCH4yFsxKTpVfd), restart.md 4a5dbcb"
+    "agent": "cl-8.maestro@dinis (gen 8), for cl-8.account.conductor@dinis (gen 7, session_015gaHddhXxR8Z7J76bVmoaZ)",
+    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+    "basis": "Site__Agent__Decisions records 2026-12-04__parent-starts and 2026-12-04__every-conductor-starts-agents (8687c6f); Dinis, event 1e5caaef in cl-8.maestro gen 8's session: \"yes recycle\"; predecessor gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK), restart.md bb97803"
   },
   "reports_to": "cl-8.maestro@dinis",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "key": {
-    "fingerprint": "sha256:e2f54ffd4fff2af8",
-    "signing_fingerprint": "sha256:bd7061c3f012a3ff",
+    "fingerprint": "sha256:c4a3c9e0ebee1c7b",
+    "signing_fingerprint": "sha256:b04be7140eb28dc1",
     "file": "site/keys/cl-8.factory.json",
-    "swap": "committed by generation 4 in f17320d, signed with its key (verified against site/keys/retired/cl-8.factory.gen4.json alone); committed file byte-identical to mine",
+    "swap": "committed by generation 5 in 3f6e19d; committed file byte-identical to mine",
     "in_team_keys_json": false
   },
   "policy": {
@@ -25,7 +25,7 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo 2026-12-04T18:55Z, at Dinis's word in this session, event 1584b4b0, 18:55:16Z: \"Yes, attach that\"); cloned at /home/user/sovereignwebsite__iac, dev 39b1279"
+    "project": "SovereignWebsite/SovereignWebsite__IaC: read only; add_repo push refused at start 2026-12-04T21:36Z (auto mode classifier, Unauthorized Access), asked of Dinis"
   },
   "wake": "none",
   "state": "handover",

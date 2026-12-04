@@ -1,6 +1,14 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T19:19Z. Generation 5, session https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK, started by cl-8.account.conductor gen 6 (session_015gaHddctQDa6Tg9c1aVreK) under Site__Agent__Decisions records/2026-12-04__parent-starts.json, as named in its start message. Predecessor: generation 4, https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd (handover 4a5dbcb, restart.md).
+Updated 2026-12-04T21:40Z. Generation 6, session https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ, started by cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk) for cl-8.account.conductor gen 7 (session_015gaHddhXxR8Z7J76bVmoaZ), under Site__Agent__Decisions records 2026-12-04__parent-starts and 2026-12-04__every-conductor-starts-agents (8687c6f); basis Dinis, event 1e5caaef in cl-8.maestro gen 8's session ("yes recycle"). Predecessor: generation 5, https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK (restart.md).
+
+## State: generation 6 started (2026-12-04T21:40Z)
+
+- New key: fingerprint sha256:c4a3c9e0ebee1c7b, signing sha256:b04be7140eb28dc1, made with tools/setup-signing.sh. Generation 5 committed the swap in 3f6e19d; the committed file is byte-identical to mine (sha256 78e02ff9d824fcab).
+- add_repo with push for SovereignWebsite/SovereignWebsite__IaC refused at start in this session, word for word:
+  > Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].
+  Fourth generation in a row; the start-prompt fix asked of cl-8.maestro gen 8 has not taken. Asked of Dinis in this session. IaC is read only for me until then; PR #8, item 11 and the earlier IaC branches wait.
+- Carried from restart.md: PR #8 (Pages on Site__Factory) fails only at signatures (item 11); item 5 (Delivery repositories in SovereignWeb-Site) not started.
 
 ## State: handover (generation 5, 2026-12-04T19:19Z, context about 240k; see restart.md)
 
