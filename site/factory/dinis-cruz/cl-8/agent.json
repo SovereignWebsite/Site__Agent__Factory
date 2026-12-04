@@ -25,11 +25,11 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: not attached in generation 5. add_repo push refused 2026-12-04T15:06Z: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Needs Dinis's line in this session."
+    "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo 2026-12-04T18:55Z, at Dinis's word in this session, event 1584b4b0, 18:55:16Z: \"Yes, attach that\"); cloned at /home/user/sovereignwebsite__iac, dev 39b1279"
   },
   "wake": "none",
   "state": "working",
-  "updated": "2026-12-04T15:07Z",
+  "updated": "2026-12-04T18:56Z",
   "waiting_on": [
     {
       "what": "IaC: retire the gen 1 cl-8.factory key entry and set the policy entry's session to mine (keeper's paths); then I publish my own key",
