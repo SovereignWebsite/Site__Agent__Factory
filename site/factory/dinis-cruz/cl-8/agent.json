@@ -28,14 +28,8 @@
   },
   "wake": "none",
   "state": "working",
-  "updated": "2026-12-04T01:57Z",
-  "waiting_on": [
-    {
-      "what": "Dinis's yes for the four Lambda cell requests (IaC work/cl-8.factory-lambda-cells, 1047412)",
-      "who": "Dinis",
-      "since": "2026-12-03T15:28Z"
-    }
-  ],
+  "updated": "2026-12-04T02:03Z",
+  "waiting_on": [],
   "read_next": [
     "now.md",
     "requests.json",

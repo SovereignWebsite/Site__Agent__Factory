@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-04T01:57Z",
+  "updated": "2026-12-04T02:03Z",
   "chain": [
     "brief",
     "decision",
@@ -35,12 +35,12 @@
       "repository": "AgileCell__Lambda__Base, __Web-Fetch, __Wayback, __Playwright",
       "for": "cl-8.aws.lambda (drafts Site__Agent__AWS de189fa)",
       "iac_branch": "work/cl-8.factory-lambda-cells",
-      "commit": "1047412",
+      "commit": "03bb6d2 (rebased from 1047412)",
       "chain": {
         "brief": "done: cl-8.aws.lambda, quoting Dinis in its session ~15:20 and ~15:21 UTC 3 Dec",
-        "decision": "waiting: Dinis's yes in this session",
-        "merge": "waiting",
-        "created": "waiting"
+        "decision": "done: Dinis in this session, 4 Dec ~01:58 UTC: \"Yes, can you merge those cells, lambda cells?\"",
+        "merge": "done: IaC dev 03bb6d2",
+        "created": "done: Org apply and DNS apply succeeded; four repos and CNAMEs checked 2026-12-04T02:03Z"
       }
     }
   ]

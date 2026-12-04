@@ -14,10 +14,16 @@ Updated 2026-12-03T14:45Z.
 
 ## Open
 - F-CL8-1 Site__Agent__JML: created by the pipeline (IaC dbeae47); jml.agents.sovereignweb.site CNAME live.
-- F-CL8-2 Lambda cells: four requests on IaC work/cl-8.factory-lambda-cells (1047412); wait on Dinis's yes in this session.
+- F-CL8-2 Lambda cells: merged (IaC 03bb6d2) and created: AgileCell__Lambda__Base, __Web-Fetch, __Wayback, __Playwright, each <label>.lambda.cells.sovereignweb.site.
 - IaC Checks flag my own policy entry (dbeae47): "cl-8.factory@dinis may not change policy/abp.json".
 
 ## Lessons (for streamlining)
 1. The session's own permission check refused add_repo until Dinis said it in this session; relays and decision records did not reach it. Ask Dinis in the agent's own session at once, in one line, rather than routing through peers.
 2. A new account's factory needs an IaC policy entry and a team/keys.json entry before it can file requests; nothing in START.md says who writes them.
 3. Hooks that check "unpushed" branches miss branches whose remote ref is not tracked in a shallow single-branch clone: set the upstream after pushing.
+
+## Dinis's questions in this session
+| Asked (UTC) | Question | Answered | Seen |
+|---|---|---|---|
+| 4 Dec ~01:57 | Attach, and is the new cl-8.factory recycling this session? | yes: pushed; no successor | yes |
+| 4 Dec ~01:58 | Merge the Lambda cells? | yes: merged 03bb6d2, four repos and CNAMEs live | not yet |
