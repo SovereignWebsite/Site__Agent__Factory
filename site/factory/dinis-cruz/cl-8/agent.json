@@ -29,7 +29,7 @@
   },
   "wake": "none",
   "state": "working",
-  "updated": "2026-12-04T04:23Z",
+  "updated": "2026-12-04T04:37Z",
   "waiting_on": [
     {
       "what": "Key swap commit of site/keys/cl-8.factory.json, signed with the old key: done, 56dce7b",
@@ -67,5 +67,11 @@
   "reports_to_home": "https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8",
   "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time.",
   "generation": 2,
-  "predecessor": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff"
+  "predecessor": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
+  "parent_conductor": {
+    "agent": "cl-8.account.conductor@dinis (gen 3)",
+    "session": "https://claude.ai/code/session_015gaHde9KEfvqqTuoLKHH9q",
+    "since": "2026-12-04T04:37Z",
+    "note": "its message 04:36Z; started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx) per get_session; gen 2 retiring"
+  }
 }
