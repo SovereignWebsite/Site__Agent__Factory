@@ -33,7 +33,7 @@
   "waiting_on": [
     {
       "what": "IaC: retire the gen 1 cl-8.factory key entry and set the policy entry's session to gen 2 (keeper's paths); then I publish my own key",
-      "who": "factory.b, c or d via cl-8.decisions gen 3",
+      "who": "factory.b, c or d via cl-8.decisions gen 4 (session_015gaHdej5FnnKNiVs2KMuJf)",
       "since": "2026-12-04T11:09Z"
     },
     {

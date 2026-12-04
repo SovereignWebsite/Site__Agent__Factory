@@ -1,6 +1,6 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T11:09:08Z. Generation 2, session https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ, started by cl-8.account.conductor (gen 2, https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json. Predecessor: https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (handover in restart.md).
+Updated 2026-12-04T11:09:52Z. Generation 2, session https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ, started by cl-8.account.conductor (gen 2, https://claude.ai/code/session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json. Predecessor: https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff (handover in restart.md).
 
 ## State: working
 
@@ -12,7 +12,7 @@ Updated 2026-12-04T11:09:08Z. Generation 2, session https://claude.ai/code/sessi
 - Parent conductor is now cl-8.account.conductor gen 4 (https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP), from 05:31Z (gen 3, session_015gaHde9KEfvqqTuoLKHH9q, from 04:36Z, replaced). Gen 3 asked Dinis to answer the IaC attach in this session.
 - Generation 1 confirmed the signers check on 56dce7b passed. cl-8.account.conductor's final checks passed (56dce7b, a2cdce3) and it archived generation 1 at 04:24Z.
 - Resolved 2026-12-04T11:09Z: Dinis in this session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only". add_repo push then succeeded; IaC cloned (dev 39b1279).
-- Next block, IaC key entry: build/abp.mjs keysChange refuses a second live key for cl-8.factory@dinis, and only the key's own holder (gen 1, archived) or an agent whose policy gives it team/keys.json (factory.b, c, d) may retire the gen 1 entry. So a keeper retires the gen 1 entry first; then I publish my own key (the own-key exception in check-signatures.mjs). The IaC policy entry also names gen 1's session; policy/abp.json is factory.b, c or d's path, not mine. Both asked of cl-8.decisions gen 3 to route to a keeper (factory.d's policy session session_015gaHde6kToHbUHDD8AN72E is not found).
+- Next block, IaC key entry: build/abp.mjs keysChange refuses a second live key for cl-8.factory@dinis, and only the key's own holder (gen 1, archived) or an agent whose policy gives it team/keys.json (factory.b, c, d) may retire the gen 1 entry. So a keeper retires the gen 1 entry first; then I publish my own key (the own-key exception in check-signatures.mjs). The IaC policy entry also names gen 1's session; policy/abp.json is factory.b, c or d's path, not mine. Both asked of cl-8.decisions gen 4 (session_015gaHdej5FnnKNiVs2KMuJf, gen 3 archived) to route to a keeper (factory.d's policy session session_015gaHde6kToHbUHDD8AN72E is not found).
 - Joiner checklist: jml.json and jml.txt (generation 1's kept as jml.gen1.json and jml.gen1.txt).
 
 ## Open
