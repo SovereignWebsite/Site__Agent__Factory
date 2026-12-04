@@ -27,9 +27,20 @@
     "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo, 2026-12-03)"
   },
   "wake": "none",
-  "state": "working",
-  "updated": "2026-12-04T02:03Z",
-  "waiting_on": [],
+  "state": "handover",
+  "updated": "2026-12-04T03:15Z",
+  "waiting_on": [
+    {
+      "what": "Merge of Site__Agent__GitHub (IaC work/cl-8.factory-github-agent 541389a) into dev: my session's check refuses it; cl-8.decisions block-04",
+      "who": "cl-8.decisions",
+      "since": "2026-12-04T02:22Z"
+    },
+    {
+      "what": "a.factory to land the six-line cancel-in-progress seed change (IaC work/cl-8.factory-cancel-in-progress ca8b389), Dinis merges",
+      "who": "a.factory / Dinis",
+      "since": "2026-12-04T03:12Z"
+    }
+  ],
   "read_next": [
     "now.md",
     "requests.json",
@@ -38,5 +49,9 @@
     "jml.txt"
   ],
   "reports_to_home": "https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8",
-  "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time."
+  "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time.",
+  "handover": {
+    "reason": "context over the 250k rule (557k at 03:15Z)",
+    "at": "2026-12-04T03:15Z"
+  }
 }

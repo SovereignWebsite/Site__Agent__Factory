@@ -27,3 +27,6 @@ Updated 2026-12-03T14:45Z.
 |---|---|---|---|
 | 4 Dec ~01:57 | Attach, and is the new cl-8.factory recycling this session? | yes: pushed; no successor | yes |
 | 4 Dec ~01:58 | Merge the Lambda cells? | yes: merged 03bb6d2, four repos and CNAMEs live | not yet |
+
+## Handover (2026-12-04T03:15Z)
+Context over the 250k rule. Open: F-CL8-3 Site__Agent__GitHub (merge refused here, with cl-8.decisions), F-CL8-4 cancel-in-progress seed change (for a.factory), F-CL8-5 key replacement by design (not started). See restart.md.

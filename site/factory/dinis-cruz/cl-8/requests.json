@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-04T02:03Z",
+  "updated": "2026-12-04T03:15Z",
   "chain": [
     "brief",
     "decision",
@@ -41,6 +41,39 @@
         "decision": "done: Dinis in this session, 4 Dec ~01:58 UTC: \"Yes, can you merge those cells, lambda cells?\"",
         "merge": "done: IaC dev 03bb6d2",
         "created": "done: Org apply and DNS apply succeeded; four repos and CNAMEs checked 2026-12-04T02:03Z"
+      }
+    },
+    {
+      "id": "F-CL8-3",
+      "repository": "Site__Agent__GitHub",
+      "agent": "cl-8.github@dinis",
+      "address": "github.agents.sovereignweb.site",
+      "iac_branch": "work/cl-8.factory-github-agent",
+      "commit": "541389a",
+      "chain": {
+        "brief": "done: cl-8.maestro and cl-8.conductor.observability",
+        "decision": "done: Dinis 02:13:01Z (cl-8.decisions session, event 0f76e41f); records 67b5f1d and 6c41ed3",
+        "merge": "refused by cl-8.factory's session check: \"[Destructive or Unwanted Actions]\"; cl-8.decisions block-04",
+        "created": "waiting"
+      }
+    },
+    {
+      "id": "F-CL8-4",
+      "repository": "seed change: cancel-in-progress false in six pages.yml",
+      "iac_branch": "work/cl-8.factory-cancel-in-progress",
+      "commit": "ca8b389",
+      "chain": {
+        "decision": "done: Dinis 03:06:41Z \"keep false\", record b0e60f8",
+        "land": "a.factory (seed/** holder)",
+        "merge": "Dinis"
+      }
+    },
+    {
+      "id": "F-CL8-5",
+      "repository": "seed signer check: key replacement by design",
+      "chain": {
+        "decision": "record 2026-12-04__key-replacement-by-design",
+        "status": "not started: cl-8.security ff85020 requires a prior fix first; seed/** and test/** outside my paths"
       }
     }
   ]
