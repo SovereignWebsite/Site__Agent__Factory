@@ -28,8 +28,8 @@
     "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo 2026-12-04T14:23Z, at Dinis's word in this session, event 344ca4b7-b9e3-40b7-a7ce-3525e2258fa5, 14:23:52Z: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\"); cloned at /home/user/sovereignwebsite__iac, dev 39b1279"
   },
   "wake": "none",
-  "state": "waiting",
-  "updated": "2026-12-04T14:25Z",
+  "state": "handover",
+  "updated": "2026-12-04T15:05Z",
   "waiting_on": [
     {
       "what": "IaC: retire the gen 1 cl-8.factory key entry and set the policy entry's session to mine (keeper's paths); then I publish my own key",
@@ -64,7 +64,8 @@
     "since": "2026-12-04T13:51Z"
   },
   "handover": {
-    "from": "generation 3, restart.md (97c32f3)",
-    "at": "2026-12-04T13:47Z"
+    "reason": "context about 280k, past the 250k rule",
+    "at": "2026-12-04T15:05Z",
+    "restart": "restart.md"
   }
 }

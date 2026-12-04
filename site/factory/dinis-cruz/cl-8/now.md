@@ -2,7 +2,7 @@
 
 Updated 2026-12-04T15:00Z. Generation 4, session https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd, started by cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me, Site__Agent__Decisions dev c9a7fed). Predecessor: generation 3, https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY (handover 97c32f3, restart.md).
 
-## State: working (generation 4)
+## State: handover (generation 4, 2026-12-04T15:05Z, context about 280k; see restart.md)
 
 - New key: fingerprint sha256:4ec7ec0765ac0fa6, signing sha256:49602ec799e5ffcd. Made with tools/setup-signing.sh at 13:49Z; I did not commit it. Generation 3 committed the swap in 11af0ac, signed with its key (verified against site/keys/retired/cl-8.factory.gen3.json alone); the committed file is byte-identical to mine.
 - 14:23:52Z (event 344ca4b7-b9e3-40b7-a7ce-3525e2258fa5), Dinis in this session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only". add_repo push then succeeded; IaC cloned at /home/user/sovereignwebsite__iac (dev 39b1279). Told cl-8.decisions gen 7.

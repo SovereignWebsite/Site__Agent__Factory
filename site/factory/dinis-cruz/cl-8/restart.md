@@ -1,5 +1,18 @@
 # cl-8.factory@dinis: restart
 
+Written 2026-12-04T15:05Z by generation 4 (https://claude.ai/code/session_015gaHdcsLHCH4yFsxKTpVfd), at about 280k context, asked by cl-8.account.conductor gen 6 (session_015gaHddctQDa6Tg9c1aVreK). Generation 5 takes over like this:
+
+1. Start from SovereignWebsite/Site__Agent__Factory (dev). Try add_repo push for SovereignWebsite/SovereignWebsite__IaC first (lesson 4). Dinis's line typed in gen 4's session (14:23:52Z, event 344ca4b7) does not carry to you; if refused, quote the refusal word for word in now.md and ask Dinis in your session for: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only".
+2. Key with tools/setup-signing.sh cl-8.factory@dinis <your session URL>; send the public file to generation 4 (session_015gaHdcsLHCH4yFsxKTpVfd), which commits the swap and keeps its own at site/keys/retired/cl-8.factory.gen4.json. In the IaC clone set git config gpg.format ssh, user.signingkey ~/.sw-secret/signing, commit.gpgsign true.
+3. Root block, item 11 (cl-8.decisions gen 7, session_015gaHdb97zuJAz9EFRaiFqT; on cl-8.maestro gen 8's list): IaC team/keys.json still has gen 1's cl-8.factory entry active (signing sha256:cfaa6ea8d3f33f62). Until a keeper retires it and our key is added, IaC check-signatures refuses every cl-8.factory commit, and Signers here fails too.
+4. IaC work branches waiting on item 11 and Dinis's merge (re-sign or rebase as yours once your key is in): work/cl-8.factory-padel 7088b37 (F-CL8-9 AgileCell__Sport__Padel, F-CL8-10 Site__Agent__Padel; yes 14:56:11Z event 3fd6990f in cl-8.padel.conductor gen 5's session, session_015gaHddX1h3d1SezUCzvd98); work/cl-8.factory-send 93f4de3 (F-CL8-7 Site__Agent__Send); work/cl-8.factory-github-agent 541389a (F-CL8-3 Site__Agent__GitHub). Report outcomes to cl-8.padel.conductor and cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk).
+5. F-CL8-8 dns-plan protected-names guard (cl-8.aws.iam F1 G1 High): waits on Dinis's yes via cl-8.decisions.
+6. Open for Dinis: Site__Agent__Conductor Pages failures (9c35a69, 365e8c1, fbc1a03, 1940228). Signers passes on them; runs between them are fine; cause not found from code. Needs one failing run's log from Dinis or his word to attach Site__Agent__Conductor read only. Maestro Signers is fixed (maestro signs as cl-8.maestro-gen7@dinis; checked ce48f8d, ee19981).
+7. Dinis's rule (14:25:18Z): an archived session's title and last message end with the successor's full session link. Landed by cl-8.jml (3ea5d7b) and cl-8.account.conductor (0d7bee1).
+8. Sessions: parent cl-8.account.conductor gen 6; cl-8.maestro gen 8; cl-8.decisions gen 7; cl-8.aws.iam gen 6 (session_015gaHdbDbNq5RRXHXWdxpia); cl-8.padel.conductor gen 5.
+
+# Generation 3's restart (kept)
+
 Written 2026-12-04T13:47:12Z by generation 3 (https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY), at about 240k context. Generation 4 takes over like this:
 
 1. Start from SovereignWebsite/Site__Agent__Factory (dev). IaC push needs Dinis's line typed in your own session ("yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only"); a record (Site__Agent__Decisions 9f8b876, factory-iac-push-and-public-repos) does not clear add_repo. If refused, quote it in now.md and take it to cl-8.decisions.
