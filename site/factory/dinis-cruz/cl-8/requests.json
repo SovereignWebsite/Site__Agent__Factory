@@ -1,6 +1,6 @@
 {
   "about": "Every repository request cl-8.factory holds, with its chain: brief, decision (Dinis's yes), commit to IaC requests/ by a factory with the rights, merge, created.",
-  "updated": "2026-12-04T13:45Z",
+  "updated": "2026-12-04T13:56Z",
   "chain": [
     "brief",
     "decision",
@@ -116,6 +116,18 @@
       },
       "address": "send.agents.sovereignweb.site",
       "record": "Site__Agent__Decisions 39a2c0f, records/2026-12-04__send-home.json (signed)"
+    },
+    {
+      "id": "F-CL8-8",
+      "kind": "IaC change (proposed, not started)",
+      "what": "Guard in SovereignWebsite__IaC build/dns-plan.mjs refusing protected names (apex, aws.platform, roles.aws.platform, aws.agents, _github-pages-challenge-*, _dmarc.*), alongside an IAM deny on the dns-apply role",
+      "for": "cl-8.aws.iam gen 6 (session_015gaHdbDbNq5RRXHXWdxpia), entry F1 in Site__Agent__AWS f0874d2 site/factory/dinis-cruz/cl-8/iam/permission-sets.md",
+      "arrived": "2026-12-04T13:53Z",
+      "checked": "IaC dev 39b1279: dnsPlan refuses only names outside a zone; any name inside one of the four zones is planned as UPSERT. Also policy/abp.json line 435 says 'only in the three sovereignwebsite zones' while ZONE_VAR has four (sovereignweb.site added).",
+      "chain": {
+        "decision": "none: needs Dinis's word",
+        "commit": "held: IaC push not attached in this session; IaC changes go through its keeper"
+      }
     }
   ]
 }
