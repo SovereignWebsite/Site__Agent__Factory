@@ -189,13 +189,14 @@
       "group": "repositories",
       "id": "repos",
       "label": "Repositories and access",
-      "status": "partial",
+      "status": "done",
       "proof": "public",
       "evidence": {
-        "quote": "Site__Agent__Factory: push (session source). SovereignWebsite__IaC: add_repo push refused in this session at 12:05Z: Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]. Site__Agent__Decisions, Site__Agent__ABP: read (git clone --depth 1)",
-        "cmd": "add_repo SovereignWebsite/SovereignWebsite__IaC access push"
+        "quote": "Site__Agent__Factory: push (session source). SovereignWebsite__IaC: push, add_repo at 13:24Z after Dinis typed in this session: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\"",
+        "cmd": "git clone --depth 1 -b dev https://github.com/SovereignWebsite/sovereignwebsite__iac",
+        "out": "dev 39b1279"
       },
-      "note": "Dinis's word was typed in generation 2's session (11:09Z), which does not reach this one; taken to cl-8.decisions gen 6, not routed round"
+      "note": "refusal at 12:05Z cleared by Dinis in this session"
     },
     {
       "group": "access",

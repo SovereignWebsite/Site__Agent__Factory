@@ -25,16 +25,16 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: read only (git clone --depth 1). add_repo push refused in this session at 12:05Z: \"Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].\" Dinis's word (11:09Z) was typed in generation 2's session. With cl-8.decisions gen 6."
+    "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo 2026-12-04T13:24Z, at Dinis's word in this session: \"yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only\")"
   },
   "wake": "none",
-  "state": "setting up",
-  "updated": "2026-12-04T12:05Z",
+  "state": "working",
+  "updated": "2026-12-04T13:26Z",
   "waiting_on": [
     {
-      "what": "IaC push attach for this session (refused, see repositories.project)",
-      "who": "cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1), then Dinis in this session",
-      "since": "2026-12-04T12:05Z"
+      "what": "Answer on making SovereignWeb-Site/Site__Factory public (Dinis's ask)",
+      "who": "cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb)",
+      "since": "2026-12-04T13:25Z"
     },
     {
       "what": "IaC: retire the gen 1 cl-8.factory key entry and set the policy entry's session to mine (keeper's paths); then I publish my own key",
@@ -64,9 +64,8 @@
   "generation": 3,
   "predecessor": "https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ",
   "parent_conductor": {
-    "agent": "cl-8.account.conductor@dinis (gen 4)",
-    "session": "https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP",
-    "since": "2026-12-04T05:31Z",
-    "note": "its message 05:31Z, replacing gen 3; started by cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx) per get_session"
+    "agent": "cl-8.account.conductor@dinis (gen 5)",
+    "session": "https://claude.ai/code/session_015gaHdc2LVRxQFYUF97v8ap",
+    "since": "2026-12-04T13:04Z"
   }
 }

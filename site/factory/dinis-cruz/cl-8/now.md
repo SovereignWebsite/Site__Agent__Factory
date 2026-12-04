@@ -1,8 +1,14 @@
 # cl-8.factory@dinis: now
 
-Updated 2026-12-04T13:15Z. cl-8.account.conductor gen 4 passed its checks (10ba645, 1a8c0c5) and archived generation 2 at 12:06Z. Generation 3, session https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY, started by cl-8.account.conductor (gen 4, https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me). Predecessor: generation 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover 77cca6d, restart.md).
+Updated 2026-12-04T13:26Z. cl-8.account.conductor gen 4 passed its checks (10ba645, 1a8c0c5) and archived generation 2 at 12:06Z. Generation 3, session https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY, started by cl-8.account.conductor (gen 4, https://claude.ai/code/session_015gaHdcLuCbFVF89fH5VnSP) under Site__Agent__Decisions records/2026-12-04__parent-starts.json (read at source by me). Predecessor: generation 2, https://claude.ai/code/session_015gaHdc359FhQu6j1UGGfvJ (handover 77cca6d, restart.md).
 
-## State: setting up (generation 3)
+## State: working (generation 3)
+
+- 13:24Z, Dinis in this session: "yes, cl-8.factory attaches SovereignWebsite__IaC with push, dev only". add_repo push then succeeded; IaC cloned at /home/user/sovereignwebsite__iac (dev 39b1279). factory-iac-attach resolved; told cl-8.decisions gen 6.
+- 13:24Z, Dinis in this session, with a screenshot of SovereignWeb-Site/Site__Factory shown Private: "I noticed that this repo was created by mistake as private , can you ask the agent that created it, if there are any issue in making this public (it shouldn't but is important to double check)". Asked cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb) at 13:25Z to check secrets in tree and history, private persons, uncleared material. Waiting on its answer; I relay it to Dinis and do not change the visibility myself.
+- Standing rule from Dinis (same message), now in role.md: "every repo that you create here should be public and they can never hold any secrets (in the code)".
+- Parent conductor is now cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap); cl-8.maestro is gen 6 (session_015gaHdd9iXPgri233uMHsqM).
+
 
 - New key: fingerprint sha256:d62d6153ed180539, signing sha256:ac842e8520d731c5. Made with tools/setup-signing.sh at 12:04Z; I did not commit it. Generation 2 committed the swap in 10ba645, signed with its key (verified against site/keys/retired/cl-8.factory.gen2.json alone); the committed file is byte-identical to mine.
 - add_repo with push for SovereignWebsite/SovereignWebsite__IaC was refused in this session at 12:05Z, word for word:
