@@ -10,7 +10,7 @@ Updated 2026-12-10T19:20Z. Generation 7, session https://claude.ai/code/session_
 - (a) Root files done: Site__Platform__SoundCloud dev 36c20f4 (my key) and 692c17f, Site__Platform__ElevenLabs dev 895dfad (my key) and 591515e: .claude/settings.json and tools/after-compact.sh, the hook removed in SoundCloud 22021c8, now finding any account's area under site/factory/. tools/check.sh passed in both. cl-8.soundcloud gen 2 and cl-8.elevenlabs gen 1 told.
 - (d) Delivery repos branch: nothing to rebase. cl-4.infra carried gen 6's work onto IaC dev (af44f03) and renamed to Site__Delivery__F-NNNN__<Name> (25e5e2d); F-0012 to F-0015 exist in SovereignWeb-Site. IaC work/cl-8.factory-delivery-repos (f899d5f) is stale; delete when IaC push is attached.
 - (b) Survey done: survey/2026-12-10__agent-repositories.md. Most gaps are agents not attached to repositories that already exist (attach, not create). Missing agent repositories: bookvault, soundcloud, services pipeline/examples/infographic/visualisation/audiogenius/sgsend, send architect, padel site keepers.
-- (c) Draft request requests/2026-12-10-agent__bookvault/site.json (Site__Agent__BookVault, github.io Pages). Not in IaC: needs Dinis's yes for the site and the IaC push attach here (R14: only infra). Reported to cl-8.maestro gen 14.
+- (c) Batch drafted for one yes: requests/2026-12-10__batch.md (eight agent repositories incl. BookVault, one book outreach repository; book cell = existing AgileCell__Marketing__Book proposed; padel keepers covered by pending Site__Agent__Padel). Dinis 18:52:10Z event 4fa74549 in bookvault's session read at source. Needs his yes and the IaC push attach here.
 
 # Generation 6 (kept)
 
