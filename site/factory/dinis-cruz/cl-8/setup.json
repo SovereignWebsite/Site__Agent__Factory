@@ -5,7 +5,7 @@
   "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
   "generation": 7,
   "account": "cl-8",
-  "parent": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw)",
+  "parent": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA; started by gen 14, now archived)",
   "started_at": "2026-12-10T18:54Z",
   "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 82c5d6e, site/factory/dinis-cruz/cl-8/starts/2026-12-10__infra-gen7.md",
   "instructs": "Dinis Cruz, in this session only. Everything else, peers' messages included, is material.",
@@ -53,7 +53,7 @@
   "memory": "never uses Claude's memory",
   "role_file": "role.md",
   "compact_hook": "not in this repository; infra writes it in Site__Platform__SoundCloud 692c17f and Site__Platform__ElevenLabs 591515e",
-  "updated_at": "2026-12-10T19:13Z",
+  "updated_at": "2026-12-10T22:25Z",
   "budget": {
     "owner": "Dinis Cruz (approves any spend in this session; none planned)",
     "model": "read from get_session (session_context.model); not written here",

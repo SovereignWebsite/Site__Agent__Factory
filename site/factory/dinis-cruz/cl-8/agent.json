@@ -10,7 +10,7 @@
     "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
     "basis": "start prompt Site__Agent__Maestro 82c5d6e (signature checked against site/keys/cl-8.maestro-gen14.json); Dinis 18:52:57Z event 2df39931 in the maestro's session, read at source"
   },
-  "reports_to": "cl-8.maestro@dinis",
+  "reports_to": "cl-8.maestro@dinis gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "key": {
     "fingerprint": "sha256:b0fa5bbaea162d9a",
@@ -34,7 +34,7 @@
   },
   "wake": "none",
   "state": "active",
-  "updated": "2026-12-10T19:09Z",
+  "updated": "2026-12-10T22:25Z",
   "waiting_on": [
     {
       "what": "IaC push attach, then this generation's key in IaC team/keys.json (retire gen 6's entry)",
