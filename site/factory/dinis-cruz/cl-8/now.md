@@ -1,4 +1,18 @@
-# cl-8.factory@dinis: now
+# cl-8.factory@dinis (cl-8.infra): now
+
+Updated 2026-12-10T19:20Z. Generation 7, session https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x, started by cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw), start prompt Site__Agent__Maestro 82c5d6e (signature checked against site/keys/cl-8.maestro-gen14.json). Predecessor: generation 6, https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ.
+
+## State: generation 7 (2026-12-10)
+
+- Key: fingerprint sha256:b0fa5bbaea162d9a, signing sha256:fad4de84dfe323d0. Gen 6 committed the swap in 950657b (checked against gen 6's key).
+- add_repo push for SovereignWebsite/SovereignWebsite__IaC refused at start, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." Fifth generation in a row. IaC is read only here until Dinis types in this session: "yes, cl-8.infra attaches SovereignWebsite__IaC with push, dev only".
+- Dinis's words read at source: 18:52:57Z event 2df39931 in cl-8.maestro gen 14's session ("yes, infra keeps the root files" and the request to set up repositories for agents that lack them); 15:25:11Z event e9be8588 and 15:29:52Z event c8eefa9f in cl-8.jml gen 4's session (three repositories per agent: "The agent repo, the cell repo, and the project/delivery repo").
+- (a) Root files done: Site__Platform__SoundCloud dev 36c20f4 (my key) and 692c17f, Site__Platform__ElevenLabs dev 895dfad (my key) and 591515e: .claude/settings.json and tools/after-compact.sh, the hook removed in SoundCloud 22021c8, now finding any account's area under site/factory/. tools/check.sh passed in both. cl-8.soundcloud gen 2 and cl-8.elevenlabs gen 1 told.
+- (d) Delivery repos branch: nothing to rebase. cl-4.infra carried gen 6's work onto IaC dev (af44f03) and renamed to Site__Delivery__F-NNNN__<Name> (25e5e2d); F-0012 to F-0015 exist in SovereignWeb-Site. IaC work/cl-8.factory-delivery-repos (f899d5f) is stale; delete when IaC push is attached.
+- (b) Survey done: survey/2026-12-10__agent-repositories.md. Most gaps are agents not attached to repositories that already exist (attach, not create). Missing agent repositories: bookvault, soundcloud, services pipeline/examples/infographic/visualisation/audiogenius/sgsend, send architect, padel site keepers.
+- (c) Draft request requests/2026-12-10-agent__bookvault/site.json (Site__Agent__BookVault, github.io Pages). Not in IaC: needs Dinis's yes for the site and the IaC push attach here (R14: only infra). Reported to cl-8.maestro gen 14.
+
+# Generation 6 (kept)
 
 Updated 2026-12-04T21:40Z. Generation 6, session https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ, started by cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk) for cl-8.account.conductor gen 7 (session_015gaHddhXxR8Z7J76bVmoaZ), under Site__Agent__Decisions records 2026-12-04__parent-starts and 2026-12-04__every-conductor-starts-agents (8687c6f); basis Dinis, event 1e5caaef in cl-8.maestro gen 8's session ("yes recycle"). Predecessor: generation 5, https://claude.ai/code/session_015gaHdavbvtoCPjq1ZSUnMK (restart.md).
 

@@ -1,0 +1,12 @@
+{
+  "label": "bookvault",
+  "group": "agents",
+  "singular": true,
+  "repo_label": "BookVault",
+  "agent": "cl-8.services.bookvault@dinis",
+  "title": "BookVault agent",
+  "description": "The BookVault agent's own site: who it is, its rules, its now and hand-over. It makes F-0012 (bookvault.app) for the services conductor.",
+  "kind": "owner",
+  "pages": "github.io",
+  "source": "Dinis Cruz, 10 Dec 2026 18:52:57Z, in cl-8.maestro gen 14's session (event 2df39931, read at source by cl-8.infra gen 7): \"there are also a number of active agents here that don't have their respective GitHub repo (like the bookvault one I was just talking to ) Can you ask the infa agent to set this up\". Rule: three repositories per agent, the agent repo, the cell repo and the project/delivery repo (Dinis, 10 Dec 15:29:52Z, in cl-8.jml gen 4's session). Its cell and delivery repositories exist (AgileCell__Marketing__Book, SovereignWeb-Site/Site__Delivery__F-0012__Bookvault); this is the missing agent repository. Draft by cl-8.infra; for Dinis's yes before it goes to IaC requests/."
+}

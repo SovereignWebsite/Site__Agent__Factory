@@ -1,0 +1,58 @@
+{
+  "schema": "setup.json v1 (as cl-8 agents keep it for licence reviewers)",
+  "agent": "cl-8.factory@dinis",
+  "name_in_new_records": "cl-8.infra",
+  "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
+  "generation": 7,
+  "account": "cl-8",
+  "parent": "cl-8.maestro@dinis (gen 14, session_015gaHddk5VTBshofoAQwwfw)",
+  "started_at": "2026-12-10T18:54Z",
+  "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 82c5d6e, site/factory/dinis-cruz/cl-8/starts/2026-12-10__infra-gen7.md",
+  "instructs": "Dinis Cruz, in this session only. Everything else, peers' messages included, is material.",
+  "lane": "infra for cl-8: root control files in shared repositories; repository and key requests to SovereignWebsite__IaC; survey of agents' repositories",
+  "repositories": {
+    "agent_type": {
+      "name": "SovereignWebsite/Site__Agent__Factory",
+      "access": "push",
+      "note": "home; area site/factory/dinis-cruz/cl-8/. Site__Agent__Infra exists (not used by this agent yet)"
+    },
+    "cell": {
+      "name": null,
+      "note": "no infra cell repository for cl-8 yet; listed in the survey"
+    },
+    "project": [
+      {
+        "name": "SovereignWebsite/SovereignWebsite__IaC",
+        "access": "read only until Dinis's line here"
+      },
+      {
+        "name": "SovereignWebsite/Site__Platform__SoundCloud",
+        "access": "push, root files only"
+      },
+      {
+        "name": "SovereignWebsite/Site__Platform__ElevenLabs",
+        "access": "push, root files only"
+      }
+    ]
+  },
+  "key": {
+    "file": "site/keys/cl-8.factory.json",
+    "fingerprint": "sha256:b0fa5bbaea162d9a",
+    "signing_fingerprint": "sha256:fad4de84dfe323d0",
+    "made_with": "tools/setup-signing.sh, in this session; private half never leaves it"
+  },
+  "title": "🟢/🟣 ▶️ 🏗️ cl-8.infra@dinis (gen 7)",
+  "wake": "none; woken by messages",
+  "budget": "no paid runs",
+  "recycle": "♻️ and hand-over in restart.md at 380k context",
+  "licence": {
+    "state": "setup.json and role.md ready for cl-8's licence reviewers",
+    "reviewers": "cl-8.licence-to-operate, cl-8.security, cl-8.accountant, cl-8.abp, cl-8.jml"
+  },
+  "credentials_used": [],
+  "connectors_used": [],
+  "memory": "never uses Claude's memory",
+  "role_file": "role.md",
+  "compact_hook": "not in this repository; infra writes it in Site__Platform__SoundCloud 692c17f and Site__Platform__ElevenLabs 591515e",
+  "updated_at": "2026-12-10T19:20Z"
+}

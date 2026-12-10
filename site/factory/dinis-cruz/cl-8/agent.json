@@ -2,22 +2,26 @@
   "agent": "cl-8.factory@dinis",
   "account": "cl-8",
   "owner": "dinis-cruz",
-  "role": "The Factory agent on Dinis's 8th Claude account: prepares cl-8's repository requests for SovereignWebsite__IaC and keeps cl-8's key entries moving. Never creates a repository: the Factory's Org apply pipeline does, on Dinis's merge.",
-  "session": "https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ",
-  "started": "2026-12-04T21:34Z",
+  "role": "cl-8's infra agent (older records: the Factory; 'factory' now means the services factory only, CLAUDE.md 7 Dec). Keeps root control files in shared Site__Platform__ repositories as their one writer; prepares cl-8's repository requests and key entries for SovereignWebsite__IaC; surveys cl-8 agents for their three repositories (agent type, cell, project or delivery). Never creates a repository: Org apply does, on Dinis's merge (R14).",
+  "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
+  "started": "2026-12-10T18:54Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 8), for cl-8.account.conductor@dinis (gen 7, session_015gaHddhXxR8Z7J76bVmoaZ)",
-    "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
-    "basis": "Site__Agent__Decisions records 2026-12-04__parent-starts and 2026-12-04__every-conductor-starts-agents (8687c6f); Dinis, event 1e5caaef in cl-8.maestro gen 8's session: \"yes recycle\"; predecessor gen 5 (session_015gaHdavbvtoCPjq1ZSUnMK), restart.md bb97803"
+    "agent": "cl-8.maestro@dinis (gen 14)",
+    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
+    "basis": "start prompt Site__Agent__Maestro 82c5d6e (signature checked against site/keys/cl-8.maestro-gen14.json); Dinis 18:52:57Z event 2df39931 in the maestro's session, read at source"
   },
   "reports_to": "cl-8.maestro@dinis",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "key": {
-    "fingerprint": "sha256:c4a3c9e0ebee1c7b",
-    "signing_fingerprint": "sha256:b04be7140eb28dc1",
+    "fingerprint": "sha256:b0fa5bbaea162d9a",
+    "signing_fingerprint": "sha256:fad4de84dfe323d0",
     "file": "site/keys/cl-8.factory.json",
-    "swap": "committed by generation 5 in 3f6e19d; committed file byte-identical to mine",
-    "in_team_keys_json": false
+    "swap": "committed by generation 6 in 950657b (checked against gen 6's key)",
+    "in_team_keys_json": false,
+    "also_published": [
+      "Site__Platform__SoundCloud 36c20f4",
+      "Site__Platform__ElevenLabs 895dfad"
+    ]
   },
   "policy": {
     "iac_entry": "cl-8.factory@dinis, dbeae47 on IaC dev",
@@ -25,39 +29,30 @@
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: push (add_repo at Dinis's word in this session); cloned at /home/user/sovereignwebsite__iac"
+    "root_files": "SovereignWebsite/Site__Platform__SoundCloud and Site__Platform__ElevenLabs: push (add_repo in this session)",
+    "project": "SovereignWebsite/SovereignWebsite__IaC: read only; add_repo push refused at start (auto mode classifier, Unauthorized Access), needs Dinis's line in this session"
   },
   "wake": "none",
-  "state": "handover",
-  "updated": "2026-12-04T19:19Z",
+  "state": "active",
+  "updated": "2026-12-10T19:20Z",
   "waiting_on": [
     {
-      "what": "IaC: retire the gen 1 cl-8.factory key entry and set the policy entry's session to mine (keeper's paths); then I publish my own key",
-      "who": "factory.b, c or d via cl-8.decisions gen 7 (session_015gaHdb97zuJAz9EFRaiFqT); its item 11",
-      "since": "2026-12-04T11:09Z"
-    },
-    {
-      "what": "Merge of Site__Agent__GitHub (IaC work/cl-8.factory-github-agent 541389a) into dev: my session's check refuses it; cl-8.decisions block-04",
-      "who": "cl-8.decisions",
-      "since": "2026-12-04T02:22Z"
-    },
-    {
-      "what": "a.factory to land the six-line cancel-in-progress seed change (IaC work/cl-8.factory-cancel-in-progress ca8b389), Dinis merges",
-      "who": "a.factory / Dinis",
-      "since": "2026-12-04T03:12Z"
+      "what": "IaC push attach, then this generation's key in IaC team/keys.json (retire gen 6's entry)",
+      "who": "Dinis, in this session",
+      "since": "2026-12-10T18:56Z"
     }
   ],
   "read_next": [
     "now.md",
-    "requests.json",
+    "restart.md",
     "role.md",
-    "jml.txt",
-    "restart.md"
+    "setup.json",
+    "requests.json"
   ],
   "reports_to_home": "https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8",
   "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time.",
-  "generation": 5,
-  "predecessor": "https://claude.ai/code/session_015gaHdbfLw6EnR8ZdHSyTsY",
+  "generation": 7,
+  "predecessor": "https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ",
   "parent_conductor": {
     "agent": "cl-8.account.conductor@dinis (gen 6)",
     "session": "https://claude.ai/code/session_015gaHddctQDa6Tg9c1aVreK",
