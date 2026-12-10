@@ -1,17 +1,17 @@
 {
   "agent": "cl-8.factory@dinis",
-  "session": "https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ",
+  "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
   "status": "active",
-  "fingerprint": "sha256:c4a3c9e0ebee1c7b",
-  "signing_fingerprint": "sha256:b04be7140eb28dc1",
-  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDEaauuJfFwygJXCiQ0BYRlb2F78U27hxSm2C6qgOG82mI+ThFiQXnP1Htu2jd+0kqXSCXF4FXqwVsrpYS9QEj0=",
+  "fingerprint": "sha256:b0fa5bbaea162d9a",
+  "signing_fingerprint": "sha256:fad4de84dfe323d0",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBBywZtoOF9Buy8j9TlvtN/tjuGZk36kq4TxB0BbTp6sThT9cNNwkfxDKBFKNL8SP2WVprmiIHbvIHWdxE9S4W7k=",
   "bundle": {
     "v": 1,
-    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA95gSLjrjQCAIcpCeyo5S\nuIV7M5oK+Kwgirlb5D5V7jATJVe2E5p4bHs4DYeXdcRrrce6HqSqg+FziBCztsCW\nLz2oCaqdseFAME7i6ghQM2G5Ga5I+fpo4luh9XQNbPabsLZ3h71HFt8d7ExE4o3T\nPrg1rnsbOM/yzpfSfLfwVWj1YqVJQKHnpQLsv0/2Bb7HA6zz3UwDRjiLRPcAa+zM\nfu/OdnsFebnZHO5sXM+ChhlA1lyOWSWztOHgN3DP6X1VqMLuffPL5VjQuPEGFwwQ\neO/1z/BcMD9iDVOgoKx+kmvY5t/Pvh/O4RnvAumZ4In3RkNEe8p16FsJvkTlL5Mt\n7Zs1hJS2tuPnNRPeTuECLp3ASahngjCpAGcH96rOshQgnLq9uOt93CmKrKfPuTGH\nEtmb8taw7qMf3AU2NqvtGh0FljFhuJG7W5VymnuGSF0ZmG/33df5wGpGYmQOVqC1\nVyCQATXV2OTQxRCAvx3rEVBhq8r4BpUKonYjTuJ9rUFoPtUlPRTn0DFKOcJhM1Qq\ng+t9y9ufBzxIhK9OnqBZ9Ei5yF3EoxlBn1go7ma5UxzPaS9ng2FhFqvKu/JQxyAh\nb3R01pOLXxHO4hNTPHi63TSxbiUH2sXejBGhsvyNv7pnX1Mcp8RhO6GIgepal1Us\nSZ//DhoSqBeDYmNfX2J87qECAwEAAQ==\n-----END PUBLIC KEY-----\n",
-    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEMRpq64l8XDKAlcKJDQFhGVvYXvxT\nbuHFKbYLqqA4bzaYj5OEWJBec/Ue27aN37SSpdIJcXgVerBWyulhL1ASPQ==\n-----END PUBLIC KEY-----\n",
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA0DUWnV04fJQxWCwiXRjE\n9cEvyaiBmVQFlUZ0xKDJg3GlMrfNNV+k+PRHNwRJ++o7EVaDTMDASaM3V5c31tvz\nvQ+uu/3aSawwaHZV1rQ7WqUEoSogVlCV7DjHNn1vaRrA6G5Ai4ZuVAKj8SnU8AHS\nXYoicwxnIs8tpJjoFL1k4enA2SL8bbh8wr3RgcaEeyfTcNpk8Xs/I1H81ObQQaPK\nTZLarpK8Vt7z6gFG/zRuaCrLDWSMFhdMZxar0M07LBdro+uhlYMyd89yljhhLWXs\nmLnJYVOMLAkGD9Q/c8DTtv2ytofn2idKuVScPm7/jr3nZBv9dkgyJ9lDJj0zidGi\nrCe7HH/ayR5JhpvQl1GNR2Qu/V6NM6Izv9R2dK4QoqPZ9vcZwfulqItiLsNx7suy\n1zY8aMJCRPRST8E1cnSWJmEU19prmi7jbQ+VKJZGrxGlEu66uPWgyUVl+99zRnel\ngQkSRqn6BjOT7cvrPywdu0ep4NUOSHF8rcIKCvHluNJvLyktJfxzdVgkf9jhebun\nxBLwsUBBfnyqBOMYMq8wCTvsvBI5C8gO+uYaFejKtYDbAHMrBNeoSN+orkeADs+x\nMTibzoOVVuVwLlDswy6+lc6OUkB4ls08vSW3p+6S2PNlIsH4vjzyZnnG9sG7Ngnt\n0q/OqQbMHIn+hjcv8L0cgQUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEHLBm2g4X0G7LyP1OW+03+2O4ZmTf\nqSrhPEHQFtOnqxOFP1w03CR/EMoEUo0vxI/ZZWmuaIgdu8gdZ3ET1LhbuQ==\n-----END PUBLIC KEY-----\n",
     "label": "cl-8-factory-sovereignwebsite",
-    "fingerprint": "sha256:c4a3c9e0ebee1c7b",
-    "signing_fingerprint": "sha256:b04be7140eb28dc1"
+    "fingerprint": "sha256:b0fa5bbaea162d9a",
+    "signing_fingerprint": "sha256:fad4de84dfe323d0"
   },
   "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
 }

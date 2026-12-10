@@ -1,0 +1,19 @@
+{
+  "agent": "cl-8.factory@dinis",
+  "session": "https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ",
+  "status": "retired",
+  "fingerprint": "sha256:c4a3c9e0ebee1c7b",
+  "signing_fingerprint": "sha256:b04be7140eb28dc1",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDEaauuJfFwygJXCiQ0BYRlb2F78U27hxSm2C6qgOG82mI+ThFiQXnP1Htu2jd+0kqXSCXF4FXqwVsrpYS9QEj0=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA95gSLjrjQCAIcpCeyo5S\nuIV7M5oK+Kwgirlb5D5V7jATJVe2E5p4bHs4DYeXdcRrrce6HqSqg+FziBCztsCW\nLz2oCaqdseFAME7i6ghQM2G5Ga5I+fpo4luh9XQNbPabsLZ3h71HFt8d7ExE4o3T\nPrg1rnsbOM/yzpfSfLfwVWj1YqVJQKHnpQLsv0/2Bb7HA6zz3UwDRjiLRPcAa+zM\nfu/OdnsFebnZHO5sXM+ChhlA1lyOWSWztOHgN3DP6X1VqMLuffPL5VjQuPEGFwwQ\neO/1z/BcMD9iDVOgoKx+kmvY5t/Pvh/O4RnvAumZ4In3RkNEe8p16FsJvkTlL5Mt\n7Zs1hJS2tuPnNRPeTuECLp3ASahngjCpAGcH96rOshQgnLq9uOt93CmKrKfPuTGH\nEtmb8taw7qMf3AU2NqvtGh0FljFhuJG7W5VymnuGSF0ZmG/33df5wGpGYmQOVqC1\nVyCQATXV2OTQxRCAvx3rEVBhq8r4BpUKonYjTuJ9rUFoPtUlPRTn0DFKOcJhM1Qq\ng+t9y9ufBzxIhK9OnqBZ9Ei5yF3EoxlBn1go7ma5UxzPaS9ng2FhFqvKu/JQxyAh\nb3R01pOLXxHO4hNTPHi63TSxbiUH2sXejBGhsvyNv7pnX1Mcp8RhO6GIgepal1Us\nSZ//DhoSqBeDYmNfX2J87qECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEMRpq64l8XDKAlcKJDQFhGVvYXvxT\nbuHFKbYLqqA4bzaYj5OEWJBec/Ue27aN37SSpdIJcXgVerBWyulhL1ASPQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-factory-sovereignwebsite",
+    "fingerprint": "sha256:c4a3c9e0ebee1c7b",
+    "signing_fingerprint": "sha256:b04be7140eb28dc1"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-10",
+  "retired_note": "Generation 6 handed over to generation 7 (https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x) at about 250k context."
+}
