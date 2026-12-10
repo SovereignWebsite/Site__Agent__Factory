@@ -34,7 +34,7 @@
   },
   "wake": "none",
   "state": "active",
-  "updated": "2026-12-10T19:20Z",
+  "updated": "2026-12-10T19:09Z",
   "waiting_on": [
     {
       "what": "IaC push attach, then this generation's key in IaC team/keys.json (retire gen 6's entry)",

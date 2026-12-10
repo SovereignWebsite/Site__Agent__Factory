@@ -1,9 +1,11 @@
 # cl-8.factory@dinis (cl-8.infra): now
 
-Updated 2026-12-10T19:20Z. Generation 7, session https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x, started by cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw), start prompt Site__Agent__Maestro 82c5d6e (signature checked against site/keys/cl-8.maestro-gen14.json). Predecessor: generation 6, https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ.
+Updated 2026-12-10T19:09Z. Generation 7, session https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x, started by cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw), start prompt Site__Agent__Maestro 82c5d6e (signature checked against site/keys/cl-8.maestro-gen14.json). Predecessor: generation 6, https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ.
 
 ## State: generation 7 (2026-12-10)
 
+- Cost (2026-12-10T19:09Z, get_session): 10.82 USD, context 307k of 1,000k (hand-over at 380k); pushes today: Site__Agent__Factory 94de379, b2cef78, 1f38e6a, 7230489; Site__Platform__SoundCloud 36c20f4, 692c17f; Site__Platform__ElevenLabs 895dfad, 591515e. No paid tools.
+- Licence round: JML conditions J1 to J4 met here; J5 is cl-8.maestro's (sessions.json); J6 (root hook in this repository) not done: root files here are a.factory's to keep (CLAUDE.md), asked of cl-8.maestro. Accountant conditions 1 to 4 met (setup.json budget, this cost line, restart.md gen 7 block, paid_tools none).
 - Key: fingerprint sha256:b0fa5bbaea162d9a, signing sha256:fad4de84dfe323d0. Gen 6 committed the swap in 950657b (checked against gen 6's key).
 - add_repo push for SovereignWebsite/SovereignWebsite__IaC refused at start, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." Fifth generation in a row. IaC is read only here until Dinis types in this session: "yes, cl-8.infra attaches SovereignWebsite__IaC with push, dev only".
 - Dinis's words read at source: 18:52:57Z event 2df39931 in cl-8.maestro gen 14's session ("yes, infra keeps the root files" and the request to set up repositories for agents that lack them); 15:25:11Z event e9be8588 and 15:29:52Z event c8eefa9f in cl-8.jml gen 4's session (three repositories per agent: "The agent repo, the cell repo, and the project/delivery repo").

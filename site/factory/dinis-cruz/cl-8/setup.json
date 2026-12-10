@@ -43,7 +43,6 @@
   },
   "title": "🟢/🟣 ▶️ 🏗️ cl-8.infra@dinis (gen 7)",
   "wake": "none; woken by messages",
-  "budget": "no paid runs",
   "recycle": "♻️ and hand-over in restart.md at 380k context",
   "licence": {
     "state": "setup.json and role.md ready for cl-8's licence reviewers",
@@ -54,5 +53,24 @@
   "memory": "never uses Claude's memory",
   "role_file": "role.md",
   "compact_hook": "not in this repository; infra writes it in Site__Platform__SoundCloud 692c17f and Site__Platform__ElevenLabs 591515e",
-  "updated_at": "2026-12-10T19:20Z"
+  "updated_at": "2026-12-10T19:09Z",
+  "budget": {
+    "owner": "Dinis Cruz (approves any spend in this session; none planned)",
+    "model": "read from get_session (session_context.model); not written here",
+    "wake": "none; woken by messages",
+    "paid_tools": "none: no connector, no paid API, no credits; the repository requests (SoundCloud, ElevenLabs root files, IaC requests) use only git and GitHub",
+    "quote_rule": "no paid run without a quote (what, tool, cost, who pays) and Dinis's yes in this session",
+    "cost_line": "now.md, from get_session usage.cost_usd and context_usage, with time and pushes"
+  },
+  "secrets_incidents": [],
+  "cell_map": {
+    "agent_type": "Site__Agent__Factory (home; Site__Agent__Infra exists, not yet used)",
+    "cell": null,
+    "cell_note": "no infra cell for cl-8; in the survey for Dinis",
+    "projects": [
+      "SovereignWebsite__IaC (read only until attach)",
+      "Site__Platform__SoundCloud (root files)",
+      "Site__Platform__ElevenLabs (root files)"
+    ]
+  }
 }
