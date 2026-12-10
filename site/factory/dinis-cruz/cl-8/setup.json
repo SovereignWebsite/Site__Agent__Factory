@@ -53,7 +53,7 @@
   "memory": "never uses Claude's memory",
   "role_file": "role.md",
   "compact_hook": "not in this repository; infra writes it in Site__Platform__SoundCloud 692c17f and Site__Platform__ElevenLabs 591515e",
-  "updated_at": "2026-12-10T19:09Z",
+  "updated_at": "2026-12-10T19:13Z",
   "budget": {
     "owner": "Dinis Cruz (approves any spend in this session; none planned)",
     "model": "read from get_session (session_context.model); not written here",
@@ -72,5 +72,42 @@
       "Site__Platform__SoundCloud (root files)",
       "Site__Platform__ElevenLabs (root files)"
     ]
+  },
+  "identity": "cl-8.infra and cl-8.factory@dinis are one agent: cl-8.infra is its name in new records (CLAUDE.md, Dinis 7 Dec: what older records call the Factory is now infra); the agent name, key file (site/keys/cl-8.factory.json) and Agent: trailer stay cl-8.factory@dinis until moved.",
+  "environment": {
+    "name": "Default",
+    "id": "env_01SXbi2s3vpJYxREyCxBU5em",
+    "scope": "personal (Dinis's), shared by his sessions on it",
+    "network": "unrestricted",
+    "setup_script": "none",
+    "environment_variable_names": [
+      "OPEN_ROUTER_KEY",
+      "SG_SEND_ACCESS_TOKEN",
+      "SOUND_CLOUD_CLIENT_ID",
+      "SOUND_CLOUD_CLIENT_SECRET"
+    ],
+    "secrets_use": "none: this agent never reads, prints or uses these variables; names only, from get_environment",
+    "connectors_used": "none",
+    "read_at": "2026-12-10T19:13Z"
+  },
+  "root_files": {
+    "basis": "Dinis Cruz, 10 Dec 2026 18:52:57Z, in cl-8.maestro gen 14's session (event 2df39931, read at source by this agent): \"yes, infra keeps the root files\"; recorded by cl-8.decisions as Site__Agent__Decisions 2026-12-10__infra-keeps-root-files (a916162), answering questions.json soundcloud-root-files",
+    "written": [
+      {
+        "repository": "SovereignWebsite/Site__Platform__SoundCloud",
+        "commits": [
+          "36c20f4 (key)",
+          "692c17f (.claude/settings.json, tools/after-compact.sh)"
+        ]
+      },
+      {
+        "repository": "SovereignWebsite/Site__Platform__ElevenLabs",
+        "commits": [
+          "895dfad (key)",
+          "591515e (.claude/settings.json, tools/after-compact.sh)"
+        ]
+      }
+    ],
+    "where_the_basis_is_recorded": "each commit message and the header of each tools/after-compact.sh name Dinis's words and the decisions record"
   }
 }
