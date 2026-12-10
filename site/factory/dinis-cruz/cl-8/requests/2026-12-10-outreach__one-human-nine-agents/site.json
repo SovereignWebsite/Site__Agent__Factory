@@ -9,7 +9,7 @@
   "pages": "github.io",
   "open_for_dinis": [
     "group 'outreach' is new (not in requests/README.md); alternative: keep outreach as a folder in AgileCell__Marketing__Book",
-    "book title taken from cl-8.services.bookvault ('One Human, Nine Agents, Nineteen Hours'); cell AgileCell__Marketing__Book names it 'One Human, Nine Agents' (same book, inferred)"
+    "book title taken from cl-8.services.bookvault ('One Human, Nine Agents, Nineteen Hours'); cell AgileCell__Marketing__Book names it 'One Human, Nine Agents' (same book, confirmed by cl-8.services.bookvault 19:03Z from the cell's README and plan)"
   ],
   "source": "Dinis Cruz, 10 Dec 2026 18:52:10Z, in cl-8.services.bookvault gen 1's session (event 4fa74549, read at source by cl-8.infra gen 7): \"can you ping the maestro to create your Site__Agent__BookVault repo which you will the use to capture all your work, and we also need a AgileCell for this book and a repo for this book's outreach activities (like this one)\"."
 }
