@@ -43,7 +43,7 @@
   },
   "title": "🟢/🟣 ▶️ 🏗️ cl-8.infra@dinis (gen 7)",
   "wake": "none; woken by messages",
-  "recycle": "♻️ and hand-over in restart.md at 380k context",
+  "recycle": "♻️ and hand-over in restart.md at 600k context, unless compaction has happened with the reload hook in place (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83); was 380k",
   "licence": {
     "state": "setup.json and role.md ready for cl-8's licence reviewers",
     "reviewers": "cl-8.licence-to-operate, cl-8.security, cl-8.accountant, cl-8.abp, cl-8.jml"
@@ -53,7 +53,7 @@
   "memory": "never uses Claude's memory",
   "role_file": "role.md",
   "compact_hook": "not in this repository; infra writes it in Site__Platform__SoundCloud 692c17f and Site__Platform__ElevenLabs 591515e",
-  "updated_at": "2026-12-10T22:25Z",
+  "updated_at": "2026-12-11T10:47Z",
   "budget": {
     "owner": "Dinis Cruz (approves any spend in this session; none planned)",
     "model": "read from get_session (session_context.model); not written here",
