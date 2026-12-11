@@ -11,7 +11,10 @@ UX (A), Site__Platform__ElevenLabs (A), Site__Platform__SoundCloud (A), ABP (I),
 D: Maestro, Conductor (all 19 areas are three levels deep), Accountant, JML, LLM, QA, Researcher, Design. H: Security, Licence-to-Operate (cl-2 agents only). The hook still prints the reload steps; only the area line says "not mapped".
 
 ## No hook (24)
-Site__Agent__: Decisions, Counsel, Strategy, Observability, Suno, Ontologist, Librarian, Outreach, Agile-Cells, Factory, Infra, Sites, Studio, Productions, Higgsfield, ElevenLabs. Others: Site__Platform__Higgsfield, Site__Platform__AWS, Site__Sport__Padel, Site__Sport__Padel__Dima, __Oscar, __Richard, Site__Tool__CRM, SovereignWeb-Site/Site__Factory.
+Site__Agent__: Decisions, Counsel, Strategy, Observability, Suno, Ontologist, Librarian, Outreach, Agile-Cells, Factory, Infra, Sites, Studio, Productions, Higgsfield, ElevenLabs. Others: Site__Platform__Higgsfield, Site__Platform__AWS, Site__Sport__Padel, Site__Sport__Padel__Oscar, __Richard, Site__Tool__CRM, SovereignWeb-Site/Site__Factory.
 
 ## Who writes root files
 No CLAUDE.md names an owner for root files, except that Dinis's 10 Dec rule (record 2026-12-10__infra-keeps-root-files) gives infra the shared Site__Platform__ repositories. Proposal for Dinis's one yes: infra (one writer per repository, across accounts by agreement with each account's infra) adds the A hook where missing and widens D and H to A, repository by repository, after attaching each with push; each change signed, check.sh run, the repository's agents told.
+
+## Updates
+- 11 Dec ~11:09Z (cl-8.maestro gen 15): Site__Sport__Padel__Dima now has a hook, added by cl-8.padel.dima gen 3 before the hold (dev 6fc0bab; settings as in Site__Agent__Conductor, its own script). Not reverted; align to the generic form when infra writes the rest. So 23 without a hook.
