@@ -4,6 +4,7 @@ Updated 2026-12-10T19:09Z. Generation 7, session https://claude.ai/code/session_
 
 ## State: generation 7 (2026-12-10)
 
+- 2026-12-12T11:20Z: ♻️ hand-over at 614k context (cost 62.99 USD, get_session). restart.md top block for gen 8. Open: seed/build fix for github.io sub-paths (Knee-VR 6f9eadd); riskmandate-indy invites by Dinis.
 - Cost (2026-12-10T19:09Z, get_session): 10.82 USD, context 307k of 1,000k (hand-over at 600k); pushes today: Site__Agent__Factory 94de379, b2cef78, 1f38e6a, 7230489; Site__Platform__SoundCloud 36c20f4, 692c17f; Site__Platform__ElevenLabs 895dfad, 591515e. No paid tools.
 - Licence round: JML conditions J1 to J4 met here; J5 is cl-8.maestro's (sessions.json); J6 (root hook in this repository) not done: root files here are a.factory's to keep (CLAUDE.md), asked of cl-8.maestro. Accountant conditions 1 to 4 met (setup.json budget, this cost line, restart.md gen 7 block, paid_tools none).
 - Key: fingerprint sha256:b0fa5bbaea162d9a, signing sha256:fad4de84dfe323d0. Gen 6 committed the swap in 950657b (checked against gen 6's key).

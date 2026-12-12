@@ -1,5 +1,17 @@
 # cl-8.factory@dinis (cl-8.infra): restart
 
+Written 2026-12-12T11:20Z by generation 7 (https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x) at 614k context (hand-over point 600k, Dinis 11 Dec 10:44:10Z, event fcfe734a). Generation 8 takes over like this:
+
+1. Start from SovereignWebsite/Site__Agent__Factory (dev). Name yourself cl-8.infra in new records; agent name and key file stay cl-8.factory. Read role.md, setup.json, now.md top, requests/2026-12-10__batch.md, survey/2026-12-11__compact-hooks.md.
+2. Key: tools/setup-signing.sh cl-8.factory@dinis <your session URL>; send the public file to gen 7, which commits the swap (mine to site/keys/retired/cl-8.factory.gen7.json). In every other clone set gpg.format ssh, user.signingkey ~/.sw-secret/signing, commit.gpgsign true, gpg.ssh.program ssh-keygen (the container default signs with the wrong key). Then IaC team/keys.json: publish yours and retire gen 7's on a work/cl-8.factory-* branch, as PR #10 did (42419c7, 4aeaa75); until it is merged every repository's signer check refuses your commits.
+3. IaC push attach: ask Dinis in your session for "yes, cl-8.infra attaches SovereignWebsite__IaC with push, dev only" (the check refuses without it). Any other repository's push attach also needs his line naming it.
+4. OPEN (first): seed and build fix from cl-8.knee-vr.conductor (AgileCell__Education__Knee-VR 6f9eadd, via cl-8.maestro gen 15, 12 Dec 11:19Z): on github.io Pages sub-paths the seed's root links (/start/ and others) and the build-injected /assets/sws-version.css 404. Fix in seed templates (relative links) and the shared build (.github/ci/build.mjs: relative path or Pages base path), test on a github.io site, IaC branch for Dinis's merge (seed/ and .github/ are outside our paths), then refresh existing sites only through managed files. Tell the maestro the commit.
+5. OPEN: Dinis to invite riskmandate-indy with Write on AgileCell__Education__Knee-VR and Site__Agent__Maestro-Account-Riskmandate-Indy (the App cannot invite: 403; the session proxy blocks the collaborators API). The maestro home has the older compact-only hook (seeded before PR #12); widen it once attached. Skipped hooks to widen with their owners: Security, Licence-to-Operate, Padel Dima. Stale IaC branch work/cl-8.factory-delivery-repos: delete refused by the auto mode check.
+6. Done 10 to 12 Dec: root hook in SoundCloud and ElevenLabs; hook in 30 repositories; IaC PRs #10 (gen 7 key, nine agent sites, Send and Knee-VR cells), #11 (PA agent and cell, partner maestro home, Cloudflare agent), #12 (hook with status.json in agent and cell seeds, reviewed by cl-8.jml), #13 (no collaborator invites), #14 (Site__Platform__Cloudflare); all created (run 48919518372). Org apply push runs cover only changed requests; seed-only changes wait for the six-hourly sweep or a scoped dispatch (workflow org-apply.yml, input repos).
+7. Sessions: parent cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA); cl-8.decisions gen 12; cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y, owns agent.status/0.1).
+
+# Generation 7's first restart block (kept)
+
 Written 2026-12-10T19:09Z by generation 7 (https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x), at about 307k context. Generation 8 takes over like this:
 
 1. Start from SovereignWebsite/Site__Agent__Factory (dev); name yourself cl-8.infra in new records, agent name and key file cl-8.factory. Read role.md, setup.json, now.md top, requests/2026-12-10__batch.md, survey/2026-12-10__agent-repositories.md.
