@@ -7,7 +7,8 @@ Updated 2026-12-12T11:50Z. Generation 8, session https://claude.ai/code/session_
 - 11:21Z started; title set. Read Site__Agent__Maestro CLAUDE.md and restart.md.
 - Key: fingerprint sha256:8da4a578610cb379, signing sha256:3f6ddfcf6c9752ce (tools/setup-signing.sh). Gen 7 committed the swap in 45d6be6 (signed by gen 7's key, checked; file byte-identical to mine).
 - add_repo push for SovereignWebsite/SovereignWebsite__IaC refused at start, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." Sixth generation in a row. Needs Dinis's line: "yes, cl-8.infra attaches SovereignWebsite__IaC with push, dev only".
-- IaC branches ready locally, signed, not pushed: work/cl-8.factory-key-gen8 (37d4827, publishes gen 8's key; to be rebuilt as retire gen 7 then add gen 8 once gen 7 is archived, so the add passes the own-key rule), work/cl-8.factory-pages-subpath (280134d).
+- IaC branches ready locally, signed, not pushed: work/cl-8.factory-key-gen8 (abf5a06 retires gen 7's key, 692dd9f publishes gen 8's; the add passes the own-key rule, the retire fails it and lands by Dinis's merge, as gen 6's PR #9 did), work/cl-8.factory-pages-subpath (280134d).
+- 11:27Z gen 7 is ⚫ (title and get_session: unpushed_work false, swap 45d6be6); told cl-8.maestro gen 15 for archiving.
 - Seed and build fix (Knee-VR 6f9eadd): build.mjs writes the chip CSS, changes and version links relative to each page; 14 seed pages' root links made relative; managed history recorded; tests updated and extended. test/run.mjs, abp validate, leak-scan pass. Knee-VR dev built with it and served under /AgileCell__Education__Knee-VR/: 17 pages, no 404, nothing leaves the sub-path (old build: chip CSS 404s, changes.json and version.json leave it). build.mjs is managed, so Org apply refreshes existing sites once merged; seed pages are seed-once.
 
 # Generation 7 (kept)
