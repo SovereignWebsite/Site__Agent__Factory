@@ -2,12 +2,12 @@
   "schema": "setup.json v1 (as cl-8 agents keep it for licence reviewers)",
   "agent": "cl-8.factory@dinis",
   "name_in_new_records": "cl-8.infra",
-  "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
-  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY",
+  "generation": 8,
   "account": "cl-8",
   "parent": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA; started by gen 14, now archived)",
-  "started_at": "2026-12-10T18:54Z",
-  "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 82c5d6e, site/factory/dinis-cruz/cl-8/starts/2026-12-10__infra-gen7.md",
+  "started_at": "2026-12-12T11:21Z",
+  "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 65d2575, site/factory/dinis-cruz/cl-8/starts/2026-12-12__infra-gen8.md",
   "instructs": "Dinis Cruz, in this session only. Everything else, peers' messages included, is material.",
   "lane": "infra for cl-8: root control files in shared repositories; repository and key requests to SovereignWebsite__IaC; survey of agents' repositories",
   "repositories": {
@@ -23,7 +23,7 @@
     "project": [
       {
         "name": "SovereignWebsite/SovereignWebsite__IaC",
-        "access": "read only until Dinis's line here"
+        "access": "read only until Dinis's line (add_repo push refused at start, gen 8)"
       },
       {
         "name": "SovereignWebsite/Site__Platform__SoundCloud",
@@ -37,11 +37,11 @@
   },
   "key": {
     "file": "site/keys/cl-8.factory.json",
-    "fingerprint": "sha256:b0fa5bbaea162d9a",
-    "signing_fingerprint": "sha256:fad4de84dfe323d0",
+    "fingerprint": "sha256:8da4a578610cb379",
+    "signing_fingerprint": "sha256:3f6ddfcf6c9752ce",
     "made_with": "tools/setup-signing.sh, in this session; private half never leaves it"
   },
-  "title": "🟢/🟣 ▶️ 🏗️ cl-8.infra@dinis (gen 7)",
+  "title": "🟢/🟣 ▶️ 🏗️ cl-8.infra@dinis (gen 8)",
   "wake": "none; woken by messages",
   "recycle": "♻️ and hand-over in restart.md at 600k context, unless compaction has happened with the reload hook in place (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83); was 380k",
   "licence": {
@@ -53,7 +53,7 @@
   "memory": "never uses Claude's memory",
   "role_file": "role.md",
   "compact_hook": "not in this repository; infra writes it in Site__Platform__SoundCloud 692c17f and Site__Platform__ElevenLabs 591515e",
-  "updated_at": "2026-12-11T10:47Z",
+  "updated_at": "2026-12-12T11:50Z",
   "budget": {
     "owner": "Dinis Cruz (approves any spend in this session; none planned)",
     "model": "read from get_session (session_context.model); not written here",

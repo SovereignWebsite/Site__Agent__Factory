@@ -3,25 +3,22 @@
   "account": "cl-8",
   "owner": "dinis-cruz",
   "role": "cl-8's infra agent (older records: the Factory; 'factory' now means the services factory only, CLAUDE.md 7 Dec). Keeps root control files in shared Site__Platform__ repositories as their one writer; prepares cl-8's repository requests and key entries for SovereignWebsite__IaC; surveys cl-8 agents for their three repositories (agent type, cell, project or delivery). Never creates a repository: Org apply does, on Dinis's merge (R14).",
-  "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
-  "started": "2026-12-10T18:54Z",
+  "session": "https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY",
+  "started": "2026-12-12T11:21Z",
   "started_by": {
-    "agent": "cl-8.maestro@dinis (gen 14)",
-    "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
-    "basis": "start prompt Site__Agent__Maestro 82c5d6e (signature checked against site/keys/cl-8.maestro-gen14.json); Dinis 18:52:57Z event 2df39931 in the maestro's session, read at source"
+    "agent": "cl-8.maestro@dinis (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+    "basis": "start prompt Site__Agent__Maestro 65d2575, site/factory/dinis-cruz/cl-8/starts/2026-12-12__infra-gen8.md; restart.md at Site__Agent__Factory 01a48cd"
   },
   "reports_to": "cl-8.maestro@dinis gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "key": {
-    "fingerprint": "sha256:b0fa5bbaea162d9a",
-    "signing_fingerprint": "sha256:fad4de84dfe323d0",
+    "fingerprint": "sha256:8da4a578610cb379",
+    "signing_fingerprint": "sha256:3f6ddfcf6c9752ce",
     "file": "site/keys/cl-8.factory.json",
-    "swap": "committed by generation 6 in 950657b (checked against gen 6's key)",
+    "swap": "committed by generation 7 in 45d6be6 (checked against gen 7's key)",
     "in_team_keys_json": false,
-    "also_published": [
-      "Site__Platform__SoundCloud 36c20f4",
-      "Site__Platform__ElevenLabs 895dfad"
-    ]
+    "iac_branch": "work/cl-8.factory-key-gen8 (local, signed 37d4827; not pushed: no IaC push attach)"
   },
   "policy": {
     "iac_entry": "cl-8.factory@dinis, dbeae47 on IaC dev",
@@ -30,16 +27,19 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
     "root_files": "SovereignWebsite/Site__Platform__SoundCloud and Site__Platform__ElevenLabs: push (add_repo in this session)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: read only; add_repo push refused at start (auto mode classifier, Unauthorized Access), needs Dinis's line in this session"
+    "project": "SovereignWebsite/SovereignWebsite__IaC: read only; add_repo push refused at start (auto mode classifier, Unauthorized Access), needs Dinis's line"
   },
   "wake": "none",
   "state": "active",
-  "updated": "2026-12-10T22:25Z",
+  "updated": "2026-12-12T11:50Z",
   "waiting_on": [
     {
-      "what": "IaC push attach, then this generation's key in IaC team/keys.json (retire gen 6's entry)",
-      "who": "Dinis, in this session",
-      "since": "2026-12-10T18:56Z"
+      "what": "IaC push attach: \"yes, cl-8.infra attaches SovereignWebsite__IaC with push, dev only\"",
+      "who": "Dinis, asked via cl-8.maestro gen 15"
+    },
+    {
+      "what": "Merge of IaC work/cl-8.factory-key-gen8 (gen 8 key in, gen 7 retired) and work/cl-8.factory-pages-subpath (seed and build fix, 280134d)",
+      "who": "Dinis"
     }
   ],
   "read_next": [
@@ -51,7 +51,7 @@
   ],
   "reports_to_home": "https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8",
   "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time.",
-  "generation": 7,
+  "generation": 8,
   "predecessor": "https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ",
   "parent_conductor": {
     "agent": "cl-8.account.conductor@dinis (gen 6)",

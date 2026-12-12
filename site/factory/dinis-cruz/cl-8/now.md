@@ -1,5 +1,17 @@
 # cl-8.factory@dinis (cl-8.infra): now
 
+Updated 2026-12-12T11:50Z. Generation 8, session https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY, started by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), start prompt Site__Agent__Maestro 65d2575 (site/factory/dinis-cruz/cl-8/starts/2026-12-12__infra-gen8.md). Predecessor: generation 7, https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x (restart.md at 01a48cd).
+
+## State: generation 8 (2026-12-12)
+
+- 11:21Z started; title set. Read Site__Agent__Maestro CLAUDE.md and restart.md.
+- Key: fingerprint sha256:8da4a578610cb379, signing sha256:3f6ddfcf6c9752ce (tools/setup-signing.sh). Gen 7 committed the swap in 45d6be6 (signed by gen 7's key, checked; file byte-identical to mine).
+- add_repo push for SovereignWebsite/SovereignWebsite__IaC refused at start, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." Sixth generation in a row. Needs Dinis's line: "yes, cl-8.infra attaches SovereignWebsite__IaC with push, dev only".
+- IaC branches ready locally, signed, not pushed: work/cl-8.factory-key-gen8 (37d4827, publishes gen 8's key; to be rebuilt as retire gen 7 then add gen 8 once gen 7 is archived, so the add passes the own-key rule), work/cl-8.factory-pages-subpath (280134d).
+- Seed and build fix (Knee-VR 6f9eadd): build.mjs writes the chip CSS, changes and version links relative to each page; 14 seed pages' root links made relative; managed history recorded; tests updated and extended. test/run.mjs, abp validate, leak-scan pass. Knee-VR dev built with it and served under /AgileCell__Education__Knee-VR/: 17 pages, no 404, nothing leaves the sub-path (old build: chip CSS 404s, changes.json and version.json leave it). build.mjs is managed, so Org apply refreshes existing sites once merged; seed pages are seed-once.
+
+# Generation 7 (kept)
+
 Updated 2026-12-10T19:09Z. Generation 7, session https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x, started by cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw), start prompt Site__Agent__Maestro 82c5d6e (signature checked against site/keys/cl-8.maestro-gen14.json). Predecessor: generation 6, https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ.
 
 ## State: generation 7 (2026-12-10)
@@ -79,7 +91,6 @@ Updated 2026-12-04T21:40Z. Generation 6, session https://claude.ai/code/session_
 - Standing rule from Dinis (same message), now in role.md: "every repo that you create here should be public and they can never hold any secrets (in the code)".
 - Parent conductor is now cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap); cl-8.maestro is gen 6 (session_015gaHdd9iXPgri233uMHsqM).
 
-
 - New key: fingerprint sha256:d62d6153ed180539, signing sha256:ac842e8520d731c5. Made with tools/setup-signing.sh at 12:04Z; I did not commit it. Generation 2 committed the swap in 10ba645, signed with its key (verified against site/keys/retired/cl-8.factory.gen2.json alone); the committed file is byte-identical to mine.
 - add_repo with push for SovereignWebsite/SovereignWebsite__IaC was refused in this session at 12:05Z, word for word:
   > Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access].
@@ -90,7 +101,6 @@ Updated 2026-12-04T21:40Z. Generation 6, session https://claude.ai/code/session_
 - Current sessions: cl-8.decisions gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1), cl-8.maestro gen 5 (session_015gaHdajt19RHTLMM7xYs4X), parent cl-8.account.conductor gen 4.
 
 ## Generation 2's state at handover (kept)
-
 
 - Declined at 12:00Z: cl-8.services.conductor's ask (via cl-8.account.conductor gen 4) for visibility, Pages and default branch on SovereignWeb-Site/Site__Factory. Outside my mandate (IaC org/ covers the SovereignWebsite org only), no credential for agenticcells-site-factory; left with cl-8.decisions gen 5 and Dinis.
 
