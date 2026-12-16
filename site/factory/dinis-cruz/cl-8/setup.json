@@ -41,7 +41,7 @@
     "signing_fingerprint": "sha256:3f6ddfcf6c9752ce",
     "made_with": "tools/setup-signing.sh, in this session; private half never leaves it"
   },
-  "title": "🟢/🟣 ▶️ 🏗️ cl-8.infra@dinis (gen 8)",
+  "title": "🟢 ▶️ 🏗️ cl-8.infra@dinis (gen 8)",
   "wake": "none; woken by messages",
   "recycle": "♻️ and hand-over in restart.md at 600k context, unless compaction has happened with the reload hook in place (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83); was 380k",
   "licence": {
@@ -53,7 +53,7 @@
   "memory": "never uses Claude's memory",
   "role_file": "role.md",
   "compact_hook": "not in this repository; infra writes it in Site__Platform__SoundCloud 692c17f and Site__Platform__ElevenLabs 591515e",
-  "updated_at": "2026-12-16T03:30Z",
+  "updated_at": "2026-12-16T03:45Z",
   "budget": {
     "owner": "Dinis Cruz (approves any spend in this session; none planned)",
     "model": "read from get_session (session_context.model); not written here",
