@@ -1,6 +1,6 @@
 # cl-8.factory@dinis (cl-8.infra): now
 
-Updated 2026-12-12T11:50Z. Generation 8, session https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY, started by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), start prompt Site__Agent__Maestro 65d2575 (site/factory/dinis-cruz/cl-8/starts/2026-12-12__infra-gen8.md). Predecessor: generation 7, https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x (restart.md at 01a48cd).
+Updated 2026-12-16T03:25Z. Generation 8, session https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY, started by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), start prompt Site__Agent__Maestro 65d2575 (site/factory/dinis-cruz/cl-8/starts/2026-12-12__infra-gen8.md). Predecessor: generation 7, https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x (restart.md at 01a48cd).
 
 ## State: generation 8 (2026-12-12)
 
@@ -13,6 +13,11 @@ Updated 2026-12-12T11:50Z. Generation 8, session https://claude.ai/code/session_
 - 11:30Z answered cl-8.knee-vr.conductor's check: the managed refresh changes only build.mjs on Knee-VR; its pages and assets are never overwritten.
 - 11:40Z from cl-8.maestro gen 15: Site__Agent__Medical-Education-Reviewer. Read at source: Dinis 11:38:12Z in cl-8.knee-vr.conductor's session (event d242a146), "So and yes, it's fine ...", a general yes to its open asks, ask 4 being this home; his words do not name it themselves. Added to IaC work/cl-8.factory-f0038 as its own commit (requests/2026-12-12-agent__medical-education-reviewer; agent cl-8.knee-vr.med-ed-reviewer). Checks pass. For his merge.
 - 11:45Z IaC branches stacked on work/cl-8.factory-key-gen8 (abf5a06 retire gen 7, 692dd9f add gen 8), so each later commit's parent already lists my key: work/cl-8.factory-pages-subpath 20d6527, work/cl-8.factory-f0038 bde158a and 5724a3f. check-signatures passes on all of them; only abf5a06 fails and lands by Dinis's merge (as PR #9). Merge order: key branch first, or one PR from f0038 or pages-subpath, which carry it.
+- 16 Dec 03:05Z woken by cl-8.maestro gen 15. IaC dev had moved 31 commits; none of my items landed; gen 7's key still live there.
+- Seed and build fix: superseded. cl-1.infra landed a base-path fix in IaC aad6a4b (12 Dec, Dinis's yes in its session): build.mjs reads site/CNAME and prefixes root-absolute links on github.io. Checked: dev's cell seed, root links unchanged, built with a github.io CNAME and crawled under /AgileCell__Test/: 12 pages, no 404, nothing leaves the sub-path. work/cl-8.factory-pages-subpath (20d6527) dropped, not pushed. Knee-VR now has its own address (IaC 3c766bf, learn group).
+- Rebased onto IaC dev 567254c: work/cl-8.factory-key-gen8 (ef555d3 retire gen 7, 4431e16 add gen 8), work/cl-8.factory-f0038 (96ad76f, 3bce013; F-0038 added after F-0041 in the external-pages list, the policy list and the Pages token list only, not the collaborators list).
+- New: work/cl-8.factory-health-override a1c0422: org/signer-overrides.json entry for Site__Health__Platform cb4d6b9 (signed by cl-8.health.platform's published key, verified here with ssh-keygen; parent 036464f predates key file 2583dbe). Dinis's basis (maestro events 9e5a587a, 6afa560c) relayed, not read at source. Tests, abp validate, leak-scan, check-signatures pass on every commit except the gen 7 retire.
+- add_repo push for IaC refused again at 03:2xZ ("auto mode classifier ... [Unauthorized Access]").
 - Seed and build fix (Knee-VR 6f9eadd): build.mjs writes the chip CSS, changes and version links relative to each page; 14 seed pages' root links made relative; managed history recorded; tests updated and extended. test/run.mjs, abp validate, leak-scan pass. Knee-VR dev built with it and served under /AgileCell__Education__Knee-VR/: 17 pages, no 404, nothing leaves the sub-path (old build: chip CSS 404s, changes.json and version.json leave it). build.mjs is managed, so Org apply refreshes existing sites once merged; seed pages are seed-once.
 
 # Generation 7 (kept)

@@ -18,7 +18,7 @@
     "file": "site/keys/cl-8.factory.json",
     "swap": "committed by generation 7 in 45d6be6 (checked against gen 7's key)",
     "in_team_keys_json": false,
-    "iac_branch": "work/cl-8.factory-key-gen8 (local, signed 37d4827; not pushed: no IaC push attach)"
+    "iac_branch": "work/cl-8.factory-key-gen8 (ef555d3 retire gen 7, 4431e16 add gen 8; local, not pushed)"
   },
   "policy": {
     "iac_entry": "cl-8.factory@dinis, dbeae47 on IaC dev",
@@ -31,14 +31,14 @@
   },
   "wake": "none",
   "state": "active",
-  "updated": "2026-12-12T11:50Z",
+  "updated": "2026-12-16T03:25Z",
   "waiting_on": [
     {
       "what": "IaC push attach: \"yes, cl-8.infra attaches SovereignWebsite__IaC with push, dev only\"",
       "who": "Dinis, asked via cl-8.maestro gen 15"
     },
     {
-      "what": "Merge of IaC work/cl-8.factory-key-gen8 (gen 8 key in, gen 7 retired) and work/cl-8.factory-pages-subpath (seed and build fix, 280134d)",
+      "what": "Merge of IaC work/cl-8.factory-key-gen8, work/cl-8.factory-f0038 (Site__Agent__Regions, F-0038 delivery, Site__Agent__Medical-Education-Reviewer) and work/cl-8.factory-health-override",
       "who": "Dinis"
     }
   ],
