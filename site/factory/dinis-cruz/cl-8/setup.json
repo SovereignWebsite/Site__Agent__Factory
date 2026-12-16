@@ -23,7 +23,7 @@
     "project": [
       {
         "name": "SovereignWebsite/SovereignWebsite__IaC",
-        "access": "read only until Dinis's line (add_repo push refused at start, gen 8)"
+        "access": "push, dev only (Dinis's line in this session, 16 Dec 2026)"
       },
       {
         "name": "SovereignWebsite/Site__Platform__SoundCloud",
@@ -53,7 +53,7 @@
   "memory": "never uses Claude's memory",
   "role_file": "role.md",
   "compact_hook": "not in this repository; infra writes it in Site__Platform__SoundCloud 692c17f and Site__Platform__ElevenLabs 591515e",
-  "updated_at": "2026-12-12T11:50Z",
+  "updated_at": "2026-12-16T03:30Z",
   "budget": {
     "owner": "Dinis Cruz (approves any spend in this session; none planned)",
     "model": "read from get_session (session_context.model); not written here",
