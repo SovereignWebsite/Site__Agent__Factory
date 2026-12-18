@@ -8,6 +8,7 @@ Raw data: `counts.json` (counts by cause, workflow, repository) and `runs-classi
 
 - 22 repositories read: the 21 most active SovereignWebsite repositories by last push, plus Site__Agent__Suno (the run in Dinis's email). 9,372 runs in the window, **1,052 failed** (11%).
 - Not read: about 115 more repositories (PrompTugal, SGit-AI, SovereignWeb-Site deliveries, AgileCell cells, the rest of SovereignWebsite). Reading a repository's Actions runs needs it attached to this session with credentials; auto mode blocked attaching them in bulk, so I stopped there. That is a choice for Dinis (below). The causes below are mostly seed-wide, so I expect the same pattern there, but I have not counted it.
+- Also seen by cl-8.infra gen 8 this week (passed on by cl-8.maestro, 00:13Z), in repositories outside my sample: commits signed before the key file was on dev (Site__Health__Platform, fixed by override) and duplicate key files with the same key after a rename (Site__Health). Overrides so far: IaC PRs #19 and #22. Its third cause (trailers outside the final block, Acemusic) matches cause 3 below.
 - Never read: SovereignWebsite/Site__Factory and SovereignWeb-Site/Site__Factory (infra's alone).
 
 ## The causes, largest first
