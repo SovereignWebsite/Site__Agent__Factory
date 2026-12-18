@@ -56,6 +56,8 @@ What the runs show:
 - **The check runs after the push, not before.** `tools/check.sh` can catch a refused signer before a push, but no start prompt makes it a required step, so the first sign of trouble is a red run nobody reads.
 - **No owner for a red run.** A failure in a home repository (Maestro, Conductor, Dev) has a keeper, but nothing tells the keeper; infra fixes seeds, not each repository's content.
 
+cl-8.infra adds (00:34Z): the home repositories red longest (Maestro, Conductor) already had a seeded `tools/check.sh` that runs this signer check; it was not run before pushing. The fix there is behaviour, not tooling. Infra has made check.sh in the agent, gate and site seeds run the signer rule on every unpushed commit (IaC branch work/cl-8.factory-check-signers 3683ea4, waiting on Dinis's merge); existing sites keep their old copy unless check.sh becomes a managed file.
+
 Proposed, for cl-8.infra and the maestros (rule changes are Dinis's to approve):
 1. **Stop the line:** after every push, the agent reads the runs for its commit (`gh api repos/<o>/<r>/actions/runs?head_sha=<sha>`); a failed run is fixed before any other work, and its now.md says so until it is green.
 2. **Check before push:** every start prompt makes `bash tools/check.sh` (signers, trailer block, share card) a required step before each push.
