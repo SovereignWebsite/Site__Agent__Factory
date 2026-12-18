@@ -46,6 +46,21 @@ GitHub emails the person whose push or account triggered a failed run. Cutting n
 
 Never: weaken the signer check, skip it, or force-push to make runs green.
 
+## Why this has not been fixed
+
+Dinis, 18 Dec ~00:30Z in this session: "My main worry here is why this hasn't been fixed, because I would expect that a failed commit, a failed GitHub action should always be a major problem."
+
+What the runs show:
+- **Nobody sees the red runs except Dinis.** Site__Agent__Maestro has failed on every push since 11 Dec 14:47Z (378 failed runs) and its keeper was still pushing at 18 Dec 00:13Z. Site__Agent__Conductor has failed since 11 Dec 00:20Z (190), Site__Agent__Dev since 13 Dec (179), CRM-ChatGPT since 15 Dec (105). GitHub emails the account the push runs under, which is Dinis, not the agent that pushed.
+- **No agent checks the result of its own push.** The rules say how to sign and push; none says "after you push, read the runs for your commit, and a red run comes before anything else".
+- **The check runs after the push, not before.** `tools/check.sh` can catch a refused signer before a push, but no start prompt makes it a required step, so the first sign of trouble is a red run nobody reads.
+- **No owner for a red run.** A failure in a home repository (Maestro, Conductor, Dev) has a keeper, but nothing tells the keeper; infra fixes seeds, not each repository's content.
+
+Proposed, for cl-8.infra and the maestros (rule changes are Dinis's to approve):
+1. **Stop the line:** after every push, the agent reads the runs for its commit (`gh api repos/<o>/<r>/actions/runs?head_sha=<sha>`); a failed run is fixed before any other work, and its now.md says so until it is green.
+2. **Check before push:** every start prompt makes `bash tools/check.sh` (signers, trailer block, share card) a required step before each push.
+3. **A daily red-runs list:** one agent (this one, or observability) publishes once a day each repository whose latest dev run is red and its keeper, and messages the keeper; a run red for more than a day goes to its maestro.
+
 ## For Dinis to choose (🙋)
 
 - **A. Coverage:** should I read the other ~115 repositories? It needs each attached to this session with credentials (read use only); auto mode blocked doing that in bulk. Yes means approving that in this session; no means this sample of 22 stands.
