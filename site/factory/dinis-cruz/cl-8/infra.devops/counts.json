@@ -1,0 +1,341 @@
+{
+  "window": "2026-12-11T00:00Z to 2026-12-18T00:30Z",
+  "source": "gh api repos/<o>/<r>/actions/runs?status=failure, plus the failed job log of each run",
+  "repositories_read": 22,
+  "failed_runs": 1052,
+  "runs_in_window": 9372,
+  "by_cause": [
+    {
+      "cause": "share_card_tags_missing",
+      "runs": 318
+    },
+    {
+      "cause": "key_not_published",
+      "runs": 205
+    },
+    {
+      "cause": "trailer_block_not_parsed",
+      "runs": 165
+    },
+    {
+      "cause": "pages_artifact_missing",
+      "runs": 161
+    },
+    {
+      "cause": "key_name_differs_from_agent_trailer",
+      "runs": 117
+    },
+    {
+      "cause": "other_or_unread",
+      "runs": 72
+    },
+    {
+      "cause": "iac_policy_paths_refused",
+      "runs": 11
+    },
+    {
+      "cause": "session_not_published_with_key",
+      "runs": 3
+    }
+  ],
+  "by_workflow": [
+    {
+      "workflow": "Pages",
+      "runs": 638
+    },
+    {
+      "workflow": "Signers",
+      "runs": 369
+    },
+    {
+      "workflow": "Checks",
+      "runs": 32
+    },
+    {
+      "workflow": "CRM tests",
+      "runs": 5
+    },
+    {
+      "workflow": "Org apply",
+      "runs": 5
+    },
+    {
+      "workflow": "Instagram post",
+      "runs": 3
+    }
+  ],
+  "by_repository": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "total_runs_since_11dec": 1597,
+      "failed": 378
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "total_runs_since_11dec": 2500,
+      "failed": 190
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Dev",
+      "total_runs_since_11dec": 1364,
+      "failed": 179
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__CRM-ChatGPT",
+      "total_runs_since_11dec": 107,
+      "failed": 105
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Security",
+      "total_runs_since_11dec": 783,
+      "failed": 42
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Suno",
+      "total_runs_since_11dec": 183,
+      "failed": 39
+    },
+    {
+      "repo": "SovereignWebsite/SovereignWebsite__IaC",
+      "total_runs_since_11dec": 249,
+      "failed": 37
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Acemusic",
+      "total_runs_since_11dec": 26,
+      "failed": 20
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Factory",
+      "total_runs_since_11dec": 89,
+      "failed": 16
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__CRM",
+      "total_runs_since_11dec": 59,
+      "failed": 16
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__CRM",
+      "total_runs_since_11dec": 355,
+      "failed": 8
+    },
+    {
+      "repo": "SovereignWebsite/Site__Health__MyKneeScore",
+      "total_runs_since_11dec": 102,
+      "failed": 7
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__Instagram",
+      "total_runs_since_11dec": 245,
+      "failed": 7
+    },
+    {
+      "repo": "SovereignWebsite/AgileCell__Service__Health",
+      "total_runs_since_11dec": 42,
+      "failed": 3
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__AceMusic",
+      "total_runs_since_11dec": 6,
+      "failed": 3
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Health",
+      "total_runs_since_11dec": 1324,
+      "failed": 1
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Observability",
+      "total_runs_since_11dec": 81,
+      "failed": 1
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__PA",
+      "total_runs_since_11dec": 42,
+      "failed": 0
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Regions",
+      "total_runs_since_11dec": 51,
+      "failed": 0
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Social",
+      "total_runs_since_11dec": 85,
+      "failed": 0
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__SoundCloud",
+      "total_runs_since_11dec": 68,
+      "failed": 0
+    },
+    {
+      "repo": "SovereignWebsite/Site__SovereignWeb__Org",
+      "total_runs_since_11dec": 14,
+      "failed": 0
+    }
+  ],
+  "by_repository_and_cause": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "cause": "share_card_tags_missing",
+      "runs": 318
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Dev",
+      "cause": "key_not_published",
+      "runs": 175
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "cause": "pages_artifact_missing",
+      "runs": 160
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__CRM-ChatGPT",
+      "cause": "trailer_block_not_parsed",
+      "runs": 94
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "cause": "key_name_differs_from_agent_trailer",
+      "runs": 58
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Security",
+      "cause": "key_name_differs_from_agent_trailer",
+      "runs": 42
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Suno",
+      "cause": "trailer_block_not_parsed",
+      "runs": 38
+    },
+    {
+      "repo": "SovereignWebsite/SovereignWebsite__IaC",
+      "cause": "other_or_unread",
+      "runs": 26
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Acemusic",
+      "cause": "trailer_block_not_parsed",
+      "runs": 20
+    },
+    {
+      "repo": "SovereignWebsite/Site__Tool__CRM",
+      "cause": "other_or_unread",
+      "runs": 16
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Factory",
+      "cause": "key_not_published",
+      "runs": 15
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "cause": "key_name_differs_from_agent_trailer",
+      "runs": 12
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__CRM-ChatGPT",
+      "cause": "key_not_published",
+      "runs": 11
+    },
+    {
+      "repo": "SovereignWebsite/SovereignWebsite__IaC",
+      "cause": "iac_policy_paths_refused",
+      "runs": 11
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "cause": "other_or_unread",
+      "runs": 10
+    },
+    {
+      "repo": "SovereignWebsite/Site__Health__MyKneeScore",
+      "cause": "other_or_unread",
+      "runs": 7
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "cause": "trailer_block_not_parsed",
+      "runs": 6
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__CRM",
+      "cause": "key_name_differs_from_agent_trailer",
+      "runs": 5
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__Instagram",
+      "cause": "trailer_block_not_parsed",
+      "runs": 4
+    },
+    {
+      "repo": "SovereignWebsite/AgileCell__Service__Health",
+      "cause": "other_or_unread",
+      "runs": 3
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__CRM",
+      "cause": "key_not_published",
+      "runs": 3
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__AceMusic",
+      "cause": "trailer_block_not_parsed",
+      "runs": 3
+    },
+    {
+      "repo": "SovereignWebsite/Site__Platform__Instagram",
+      "cause": "other_or_unread",
+      "runs": 3
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Dev",
+      "cause": "other_or_unread",
+      "runs": 2
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Dev",
+      "cause": "session_not_published_with_key",
+      "runs": 2
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "cause": "other_or_unread",
+      "runs": 2
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "cause": "key_not_published",
+      "runs": 1
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "cause": "session_not_published_with_key",
+      "runs": 1
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Factory",
+      "cause": "pages_artifact_missing",
+      "runs": 1
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Health",
+      "cause": "other_or_unread",
+      "runs": 1
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Observability",
+      "cause": "other_or_unread",
+      "runs": 1
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Suno",
+      "cause": "other_or_unread",
+      "runs": 1
+    }
+  ]
+}

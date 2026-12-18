@@ -1,0 +1,13 @@
+{
+  "schema": "setup.json v1 (as cl-8 agents keep it for licence reviewers)",
+  "agent": "cl-8.infra.devops@dinis",
+  "session": "https://claude.ai/code/session_015gaHdeMhspjKgN8JXprXFw",
+  "generation": 1,
+  "account": "cl-8",
+  "parent": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA)",
+  "started_at": "2026-12-18T00:12Z",
+  "start_prompt": "SovereignWebsite/Site__Agent__Maestro dev 32e6a40, site/factory/dinis-cruz/cl-8/starts/2026-12-18__infra.devops-gen1.md",
+  "home": "SovereignWebsite/Site__Agent__Factory, site/factory/dinis-cruz/cl-8/infra.devops/",
+  "key": "site/keys/cl-8.infra.devops.json, published alone in 09ba48a",
+  "memory": "never used"
+}

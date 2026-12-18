@@ -1,0 +1,16 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.infra.devops@dinis",
+  "account": "cl-8",
+  "cell": "infra (cl-8)",
+  "session": "https://claude.ai/code/session_015gaHdeMhspjKgN8JXprXFw",
+  "at": "2026-12-18T00:35Z",
+  "change": "new agent, generation 1, started by cl-8.maestro gen 15",
+  "checks": [
+    {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done"},
+    {"group": "identity", "id": "key", "label": "Key published alone in its own commit", "status": "done", "evidence": "09ba48a"},
+    {"group": "area", "id": "area", "label": "agent.json, now.md, role.md, restart.md, setup.json", "status": "done"},
+    {"group": "rules", "id": "memory", "label": "Claude's memory not used", "status": "done"}
+  ]
+}

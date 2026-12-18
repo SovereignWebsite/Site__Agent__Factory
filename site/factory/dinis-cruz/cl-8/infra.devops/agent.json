@@ -1,0 +1,18 @@
+{
+  "agent": "cl-8.infra.devops@dinis",
+  "generation": 1,
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "role": "DevOps reviewer for failed GitHub Actions runs across the organisations' repositories; read only, proposes fixes to keepers and infra.",
+  "session": "https://claude.ai/code/session_015gaHdeMhspjKgN8JXprXFw",
+  "started": "2026-12-18T00:12Z",
+  "started_by": {"agent": "cl-8.maestro@dinis (gen 15)", "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA", "basis": "start prompt Site__Agent__Maestro 32e6a40, site/factory/dinis-cruz/cl-8/starts/2026-12-18__infra.devops-gen1.md"},
+  "works_with": "cl-8.infra gen 8 (session_015gaHdb5TVVWSWSVYTDhCLY)",
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {"file": "site/keys/cl-8.infra.devops.json", "signing_fingerprint": "sha256:b8c22dca63575606", "published_in": "09ba48a"},
+  "repositories": {"home": "SovereignWebsite/Site__Agent__Factory: push, this area only", "reads": "Actions runs of repositories attached read-only; never Site__Factory"},
+  "state": "waiting",
+  "waiting_on": [{"what": "Dinis's choices A, B, C in report.md", "who": "Dinis Cruz", "since": "2026-12-18T00:35Z"}],
+  "updated": "2026-12-18T00:35Z",
+  "read_next": ["now.md", "report.md", "counts.json", "role.md", "restart.md"]
+}
