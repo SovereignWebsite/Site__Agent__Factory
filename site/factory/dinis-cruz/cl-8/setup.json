@@ -2,8 +2,8 @@
   "schema": "setup.json v1 (as cl-8 agents keep it for licence reviewers)",
   "agent": "cl-8.factory@dinis",
   "name_in_new_records": "cl-8.infra",
-  "session": "https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY",
-  "generation": 8,
+  "session": "https://claude.ai/code/session_015gaHddTsvG9kJ8LG6Fc44Q",
+  "generation": 9,
   "account": "cl-8",
   "parent": "cl-8.maestro@dinis (gen 15, session_015gaHdbQM2tYFmsFhLeHuJA; started by gen 14, now archived)",
   "started_at": "2026-12-12T11:21Z",
@@ -23,7 +23,7 @@
     "project": [
       {
         "name": "SovereignWebsite/SovereignWebsite__IaC",
-        "access": "push, dev only (Dinis's line in this session, 16 Dec 2026)"
+        "access": "push, dev only, once Dinis types the attach line in this session (gen 9: not yet; read by clone meanwhile)"
       },
       {
         "name": "SovereignWebsite/Site__Platform__SoundCloud",
@@ -36,12 +36,13 @@
     ]
   },
   "key": {
-    "file": "site/keys/cl-8.factory.json",
-    "fingerprint": "sha256:8da4a578610cb379",
-    "signing_fingerprint": "sha256:3f6ddfcf6c9752ce",
+    "file": "site/keys/cl-8.infra-gen9.json",
+    "agent": "cl-8.infra-gen9@dinis",
+    "fingerprint": "sha256:75c699e73dbb52b3",
+    "signing_fingerprint": "sha256:b1aff27981a2ac5d",
     "made_with": "tools/setup-signing.sh, in this session; private half never leaves it"
   },
-  "title": "🟢 ▶️ 🏗️ cl-8.infra@dinis (gen 8)",
+  "title": "🟢 ▶️ 🏗️ cl-8.infra@dinis (gen 9)",
   "wake": "none; woken by messages",
   "recycle": "♻️ and hand-over in restart.md at 600k context, unless compaction has happened with the reload hook in place (Dinis, 11 Dec 10:44:10Z, event fcfe734a; Site__Agent__Maestro CLAUDE.md e2afb83); was 380k",
   "licence": {
@@ -73,7 +74,7 @@
       "Site__Platform__ElevenLabs (root files)"
     ]
   },
-  "identity": "cl-8.infra and cl-8.factory@dinis are one agent: cl-8.infra is its name in new records (CLAUDE.md, Dinis 7 Dec: what older records call the Factory is now infra); the agent name, key file (site/keys/cl-8.factory.json) and Agent: trailer stay cl-8.factory@dinis until moved.",
+  "identity": "cl-8.infra and cl-8.factory@dinis are one agent: cl-8.infra is its name in new records (CLAUDE.md, Dinis 7 Dec). From gen 9 the Agent: trailer equals the key file's agent field (infra.devops report, Site__Agent__Factory e54ae52): here cl-8.infra-gen9@dinis (site/keys/cl-8.infra-gen9.json); in SovereignWebsite__IaC cl-8.factory@dinis, the name its policy and team/keys.json use.",
   "environment": {
     "name": "Default",
     "id": "env_01SXbi2s3vpJYxREyCxBU5em",
