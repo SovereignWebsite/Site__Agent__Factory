@@ -18,7 +18,7 @@
     "file": "site/keys/cl-8.infra-gen9.json (agent cl-8.infra-gen9@dinis, published by me in 511c80d)",
     "trailers": "here Agent: cl-8.infra-gen9@dinis; in IaC Agent: cl-8.factory@dinis (its policy and team/keys.json entry name)",
     "in_team_keys_json": false,
-    "iac_branch": "work/cl-8.factory-gen9-key (local, signed: b60c291 retires gen 8, 9f52646 adds gen 9); waits on the IaC attach and Dinis's merge"
+    "iac_branch": "work/cl-8.factory-gen9-key pushed (b60c291 retires gen 8, 9f52646 adds gen 9); waits on Dinis's merge"
   },
   "policy": {
     "iac_entry": "cl-8.factory@dinis, dbeae47 on IaC dev",
@@ -27,13 +27,12 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
     "root_files": "SovereignWebsite/Site__Platform__SoundCloud and Site__Platform__ElevenLabs: push (add_repo in this session)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: push, dev only, once Dinis types the attach line in this session (not yet)"
+    "project": "SovereignWebsite/SovereignWebsite__IaC: push, dev only (Dinis's yes in this session, 19 Dec ~14:47Z)"
   },
   "wake": "none",
-  "state": "onboarding",
-  "updated": "2026-12-19T14:10Z",
+  "state": "active",
+  "updated": "2026-12-19T14:50Z",
   "waiting_on": [
-    "Dinis: IaC attach line in this session",
     "Dinis: merge of the gen 9 key branch",
     "Dinis: check.sh seed PR (IaC 3683ea4)",
     "Dinis: CRM-ChatGPT unsigned allowance choice"

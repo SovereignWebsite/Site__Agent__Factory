@@ -23,7 +23,7 @@
     "project": [
       {
         "name": "SovereignWebsite/SovereignWebsite__IaC",
-        "access": "push, dev only, once Dinis types the attach line in this session (gen 9: not yet; read by clone meanwhile)"
+        "access": "push, dev only (Dinis's yes in this session, 19 Dec 2026)"
       },
       {
         "name": "SovereignWebsite/Site__Platform__SoundCloud",

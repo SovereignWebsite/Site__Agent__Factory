@@ -7,9 +7,9 @@ Updated 2026-12-19T14:10Z. Generation 9, session https://claude.ai/code/session_
 - 13:57Z started; title set. Read Site__Agent__Maestro CLAUDE.md and restart.md.
 - Key: signing sha256:b1aff27981a2ac5d, published by me under the name I sign as here: site/keys/cl-8.infra-gen9.json, agent cl-8.infra-gen9@dinis (511c80d, verified). Trailers here: Agent: cl-8.infra-gen9@dinis, one final block. In IaC I sign as cl-8.factory@dinis, the name its policy and team/keys.json use.
 - IaC branch work/cl-8.factory-gen9-key, local and signed, not pushed: b60c291 retires gen 8's entry, 9f52646 adds gen 9's. check-signatures: the add passes, the retire fails and lands by Dinis's merge (as PR #17).
-- Not tried: add_repo push for IaC. Needs Dinis's line in this session: "yes, cl-8.infra attaches SovereignWebsite__IaC with push, dev only".
 - 13:59Z cl-8.health.conductor: both health questions (standards clash, health provider change) are with Dinis; it will send me the event ids of his answers.
 - 14:00Z gen 8 is ⚫ (title and get_session: unpushed_work false); it retired its key file to site/keys/retired/cl-8.factory.gen8.json (63c0e53). Told cl-8.maestro for archiving.
+- ~14:47Z Dinis in this session, answering my ask for the IaC attach line: "Yes and once the archive is done, please archive the other session". add_repo push for IaC succeeded. Pushed work/cl-8.factory-gen9-key (b60c291, 9f52646; no PR yet). Archiving gen 8 is the parent's job: passed his words verbatim to cl-8.maestro.
 - Open from gen 8 (restart.md): 4 check.sh seed (IaC 3683ea4, Dinis's yes); 4b nine health sites (validator change for health provider, then nine requests); 4c CRM-ChatGPT unsigned allowance (Dinis's choice; a signer check change is outside my role unless he extends it here).
 
 ## State: generation 8 (2026-12-12)
