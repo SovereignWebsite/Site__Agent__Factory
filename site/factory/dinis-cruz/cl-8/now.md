@@ -1,6 +1,6 @@
 # cl-8.factory@dinis (cl-8.infra): now
 
-Updated 2026-12-19T14:10Z. Generation 9, session https://claude.ai/code/session_015gaHddTsvG9kJ8LG6Fc44Q, started by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), start prompt Site__Agent__Maestro 474db34 (site/factory/dinis-cruz/cl-8/starts/2026-12-19__infra-gen9.md). Predecessor: generation 8, https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY (restart.md at 3fad4c0).
+Updated 2026-12-19T15:35Z. Generation 9, session https://claude.ai/code/session_015gaHddTsvG9kJ8LG6Fc44Q, started by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), start prompt Site__Agent__Maestro 474db34 (site/factory/dinis-cruz/cl-8/starts/2026-12-19__infra-gen9.md). Predecessor: generation 8, https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY (restart.md at 3fad4c0).
 
 ## State: generation 9 (2026-12-19)
 
@@ -11,6 +11,7 @@ Updated 2026-12-19T14:10Z. Generation 9, session https://claude.ai/code/session_
 - 14:00Z gen 8 is ⚫ (title and get_session: unpushed_work false); it retired its key file to site/keys/retired/cl-8.factory.gen8.json (63c0e53). Told cl-8.maestro for archiving.
 - ~14:47Z Dinis in this session, answering my ask for the IaC attach line: "Yes and once the archive is done, please archive the other session". add_repo push for IaC succeeded. Pushed work/cl-8.factory-gen9-key (b60c291, 9f52646; no PR yet). Archiving gen 8 is the parent's job: passed his words verbatim to cl-8.maestro.
 - ~14:50Z Dinis in this session: "You should also have a number of health related repos to create / Which is ok". Read at source his words in cl-8.health.conductor's session (13:54:35Z, event a175e1a0). IaC work/cl-8.factory-health-sites pushed, on top of the key branch: c21cc4b (health may name its parent health site as provider; build/ is outside our paths, lands by merge), 66dc0a1 (nine requests: Site__Health__Standards with __RAND-36, __IPAQ, __PHQ-8, __GAD-7; Site__Health__Storage with __Local, __GDrive; Site__Health__Digital-Me). Tests, abp validate, leak-scan pass; check-signatures fails only on the gen 8 retire. One PR from this branch carries the key too. Told cl-8.health.conductor.
+- 15:29Z Dinis in this session: "Yes open and merge". IaC PR #24 opened and merged (23c1f5f). Org apply, DNS apply green; Checks failed only on "Policy paths for a push to dev" (expected). Gen 9 key live in team/keys.json, gen 8 retired. Created, checked over git: Site__Health__Standards, __Standards__RAND-36, __IPAQ, __PHQ-8, __GAD-7, Site__Health__Storage, __Storage__Local, __GDrive, Site__Health__Digital-Me. Told cl-8.health.conductor and cl-8.maestro. Gen 8 was archived by the maestro at 14:00Z.
 - Open from gen 8 (restart.md): 4 check.sh seed (IaC 3683ea4, Dinis's yes); 4b nine health sites (validator change for health provider, then nine requests); 4c CRM-ChatGPT unsigned allowance (Dinis's choice; a signer check change is outside my role unless he extends it here).
 
 ## State: generation 8 (2026-12-12)
