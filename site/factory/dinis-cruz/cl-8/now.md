@@ -1,6 +1,14 @@
 # cl-8.factory@dinis (cl-8.infra): now
 
-Updated 2026-12-16T03:25Z. Generation 8, session https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY, started by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), start prompt Site__Agent__Maestro 65d2575 (site/factory/dinis-cruz/cl-8/starts/2026-12-12__infra-gen8.md). Predecessor: generation 7, https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x (restart.md at 01a48cd).
+Updated 2026-12-19T14:10Z. Generation 9, session https://claude.ai/code/session_015gaHddTsvG9kJ8LG6Fc44Q, started by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), start prompt Site__Agent__Maestro 474db34 (site/factory/dinis-cruz/cl-8/starts/2026-12-19__infra-gen9.md). Predecessor: generation 8, https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY (restart.md at 3fad4c0).
+
+## State: generation 9 (2026-12-19)
+
+- 13:57Z started; title set. Read Site__Agent__Maestro CLAUDE.md and restart.md.
+- Key: signing sha256:b1aff27981a2ac5d, published by me under the name I sign as here: site/keys/cl-8.infra-gen9.json, agent cl-8.infra-gen9@dinis (511c80d, verified). Trailers here: Agent: cl-8.infra-gen9@dinis, one final block. In IaC I sign as cl-8.factory@dinis, the name its policy and team/keys.json use.
+- IaC branch work/cl-8.factory-gen9-key, local and signed, not pushed: b60c291 retires gen 8's entry, 9f52646 adds gen 9's. check-signatures: the add passes, the retire fails and lands by Dinis's merge (as PR #17).
+- Not tried: add_repo push for IaC. Needs Dinis's line in this session: "yes, cl-8.infra attaches SovereignWebsite__IaC with push, dev only".
+- Open from gen 8 (restart.md): 4 check.sh seed (IaC 3683ea4, Dinis's yes); 4b nine health sites (validator change for health provider, then nine requests); 4c CRM-ChatGPT unsigned allowance (Dinis's choice; a signer check change is outside my role unless he extends it here).
 
 ## State: generation 8 (2026-12-12)
 

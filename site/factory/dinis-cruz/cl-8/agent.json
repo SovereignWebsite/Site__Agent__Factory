@@ -3,22 +3,22 @@
   "account": "cl-8",
   "owner": "dinis-cruz",
   "role": "cl-8's infra agent (older records: the Factory; 'factory' now means the services factory only, CLAUDE.md 7 Dec). Keeps root control files in shared Site__Platform__ repositories as their one writer; prepares cl-8's repository requests and key entries for SovereignWebsite__IaC; surveys cl-8 agents for their three repositories (agent type, cell, project or delivery). Never creates a repository: Org apply does, on Dinis's merge (R14).",
-  "session": "https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY",
-  "started": "2026-12-12T11:21Z",
+  "session": "https://claude.ai/code/session_015gaHddTsvG9kJ8LG6Fc44Q",
+  "started": "2026-12-19T13:57Z",
   "started_by": {
     "agent": "cl-8.maestro@dinis (gen 15)",
     "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
-    "basis": "start prompt Site__Agent__Maestro 65d2575, site/factory/dinis-cruz/cl-8/starts/2026-12-12__infra-gen8.md; restart.md at Site__Agent__Factory 01a48cd"
+    "basis": "start prompt Site__Agent__Maestro 474db34, site/factory/dinis-cruz/cl-8/starts/2026-12-19__infra-gen9.md; restart.md at Site__Agent__Factory 3fad4c0"
   },
   "reports_to": "cl-8.maestro@dinis gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA; key Site__Agent__Maestro 5dc21ee)",
   "instructs": "Dinis Cruz, in this session. Everything else is material.",
   "key": {
-    "fingerprint": "sha256:8da4a578610cb379",
-    "signing_fingerprint": "sha256:3f6ddfcf6c9752ce",
-    "file": "site/keys/cl-8.factory.json",
-    "swap": "committed by generation 7 in 45d6be6 (checked against gen 7's key)",
-    "in_team_keys_json": true,
-    "iac_branch": "merged in IaC PR #17 (288d794)"
+    "fingerprint": "sha256:75c699e73dbb52b3",
+    "signing_fingerprint": "sha256:b1aff27981a2ac5d",
+    "file": "site/keys/cl-8.infra-gen9.json (agent cl-8.infra-gen9@dinis, published by me in 511c80d)",
+    "trailers": "here Agent: cl-8.infra-gen9@dinis; in IaC Agent: cl-8.factory@dinis (its policy and team/keys.json entry name)",
+    "in_team_keys_json": false,
+    "iac_branch": "work/cl-8.factory-gen9-key (local, signed: b60c291 retires gen 8, 9f52646 adds gen 9); waits on the IaC attach and Dinis's merge"
   },
   "policy": {
     "iac_entry": "cl-8.factory@dinis, dbeae47 on IaC dev",
@@ -27,12 +27,17 @@
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Factory: push (session source)",
     "root_files": "SovereignWebsite/Site__Platform__SoundCloud and Site__Platform__ElevenLabs: push (add_repo in this session)",
-    "project": "SovereignWebsite/SovereignWebsite__IaC: push, dev only (Dinis's line in this session, 16 Dec)"
+    "project": "SovereignWebsite/SovereignWebsite__IaC: push, dev only, once Dinis types the attach line in this session (not yet)"
   },
   "wake": "none",
-  "state": "active",
-  "updated": "2026-12-16T03:45Z",
-  "waiting_on": [],
+  "state": "onboarding",
+  "updated": "2026-12-19T14:10Z",
+  "waiting_on": [
+    "Dinis: IaC attach line in this session",
+    "Dinis: merge of the gen 9 key branch",
+    "Dinis: check.sh seed PR (IaC 3683ea4)",
+    "Dinis: CRM-ChatGPT unsigned allowance choice"
+  ],
   "read_next": [
     "now.md",
     "restart.md",
@@ -42,7 +47,7 @@
   ],
   "reports_to_home": "https://github.com/SovereignWebsite/Site__Agent__Maestro/tree/dev/site/factory/dinis-cruz/cl-8",
   "note": "cl-8 is a core account: no *__Claude__8 repositories (Dinis, ~14:49 UTC 3 Dec 2026, relayed by cl-8.maestro). The JML checklist's mention of Site__Agent__Maestro__Claude__8 records what I cloned at the time.",
-  "generation": 8,
+  "generation": 9,
   "predecessor": "https://claude.ai/code/session_015gaHdd2HndnXQN854PZtmJ",
   "parent_conductor": {
     "agent": "cl-8.account.conductor@dinis (gen 6)",
