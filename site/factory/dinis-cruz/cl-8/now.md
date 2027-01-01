@@ -1,6 +1,6 @@
 # cl-8.factory@dinis (cl-8.infra): now
 
-Updated 2026-12-28T14:50Z. Generation 9, session https://claude.ai/code/session_015gaHddTsvG9kJ8LG6Fc44Q, started by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), start prompt Site__Agent__Maestro 474db34 (site/factory/dinis-cruz/cl-8/starts/2026-12-19__infra-gen9.md). Predecessor: generation 8, https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY (restart.md at 3fad4c0).
+Updated 2027-01-01T17:15Z. Generation 9, session https://claude.ai/code/session_015gaHddTsvG9kJ8LG6Fc44Q, started by cl-8.maestro gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA), start prompt Site__Agent__Maestro 474db34 (site/factory/dinis-cruz/cl-8/starts/2026-12-19__infra-gen9.md). Predecessor: generation 8, https://claude.ai/code/session_015gaHdb5TVVWSWSVYTDhCLY (restart.md at 3fad4c0).
 
 ## State: generation 9 (2026-12-19)
 
@@ -15,6 +15,7 @@ Updated 2026-12-28T14:50Z. Generation 9, session https://claude.ai/code/session_
 - 22 Dec 17:12Z from cl-8.maestro: seed hook for tools/site-address.mjs (cl-8.omkneehealth.conductor; Site__Health__MyKneeScore 3dc20f2..006b506). IaC work/cl-8.factory-seed-site-address pushed: same four lines in all four seeds' build.mjs; tests, abp, leak-scan pass; seed build checked with and without the tool. Lands by Dinis's merge; asked him here.
 - 28 Dec 14:44Z from cl-8.maestro: Dinis in its session, read at source (event 169cabf2, 14:43:46Z): "yes, merge the seed site-address PR". Opened IaC PR #25 (work/cl-8.factory-seed-site-address). Not merged: merges need his word in this session (restart.md 3); asked the maestro to ask him here.
 - 28 Dec Dinis in this session: "Merge PR 25". IaC PR #25 merged (b38bf54); Checks failed only on policy paths (expected). Existing sites get it at Org apply's six-hourly sweep. Told cl-8.maestro.
+- 1 Jan 17:10Z from cl-8.maestro (for cl-8.send.conductor): leak scan stops local check.sh in Site__Agent__Conductor on two review files (test fixtures). Answered both: vault route (files to the send vault, SHA-256 note in the repository), no scanner exception; an exception list only on Dinis's word here and cl-8.security's review. No change made.
 - Open from gen 8 (restart.md): 4 check.sh seed (IaC 3683ea4, Dinis's yes); 4b nine health sites (validator change for health provider, then nine requests); 4c CRM-ChatGPT unsigned allowance (Dinis's choice; a signer check change is outside my role unless he extends it here).
 
 ## State: generation 8 (2026-12-12)
